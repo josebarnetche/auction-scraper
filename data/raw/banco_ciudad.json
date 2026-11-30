@@ -1,111 +1,5 @@
 [
   {
-    "id": "banco_ciudad:4001",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4001",
-    "title": "PLAYSTATIONS, CONSOLAS Y ACCESORIOS",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 341250.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-03T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144826/1"
-    ],
-    "scraped_at": "2026-11-29T11:20:44.508593+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:4001:37",
-        "lot_number": 37,
-        "title": "Av. San Martín 1101 Clorinda Formosa. Lote 38: Ruta Nacional 121 - km 5,5 - Santo Tomé - CORRIENTES Lote 39: Gunther 1160 Oberá – MISIONES Lotes 40 a 42: Av. Tulo Llamosas 9.975 Posadas - MISIONES La ",
-        "description": "",
-        "base_price": 341250.0,
-        "currency": "ARS",
-        "base_price_usd": 201.33,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4001/37"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4001:205",
-        "lot_number": 205,
-        "title": "000,00 1 UNIDAD SEGÚN DETALLE: CONSOLA NINTENDO SWITCH 64GB CONTROLES , PANTA... Dep. en garantía:",
-        "description": "",
-        "base_price": 41000.0,
-        "currency": "ARS",
-        "base_price_usd": 24.19,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4001/205"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4001:341",
-        "lot_number": 341,
-        "title": "250,00 1 UNIDAD SEGÚN DETALLE: PLAYSTATION VR2 PARA PLAYSTATION5 CONTIENE VIS... Dep. en garantía:",
-        "description": "",
-        "base_price": 68250.0,
-        "currency": "ARS",
-        "base_price_usd": 40.27,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4001/341"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 3
-  },
-  {
-    "id": "banco_ciudad:4015",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4015",
-    "title": "DERECHOS FIDUCIARIOS SOBRE LA U.F. 381, BARRIO HORIZONTES AL SUR RUTA 16, KM 1,5, entre AV. NESTOR KIRCHNER Y R.P. 58 GUERNICA, PROVINCIA DE BS. AS.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 166884.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-18T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145297/1"
-    ],
-    "scraped_at": "2026-11-29T11:20:52.435644+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
     "id": "banco_ciudad:4009",
     "source": "banco_ciudad",
     "source_url": "https://subastas.bancociudad.com.ar/subasta/4009",
@@ -124,7 +18,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145073/1"
     ],
-    "scraped_at": "2026-11-29T11:20:59.047569+00:00",
+    "scraped_at": "2026-11-30T12:46:49.483408+00:00",
     "extra": {},
     "lots": [
       {
@@ -150,6 +44,126 @@
     "lot_count": 1
   },
   {
+    "id": "banco_ciudad:3995",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/3995",
+    "title": "HUSARES 1550 - VILLA TESEI - HURLINGHAM - PCIA. DE BS. AS.",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 26755.85,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-04T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144771/1"
+    ],
+    "scraped_at": "2026-11-30T12:46:56.840163+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4000",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4000",
+    "title": "Calle 471 Nro. 1309, U.F. 1 esquina 8, de la localidad de City Bell, Partido de La Plata, Provincia de Buenos Aires.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 28762.54,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-16T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144825/1"
+    ],
+    "scraped_at": "2026-11-30T12:47:20.582070+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:3993",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/3993",
+    "title": "AV. HIPOLITO YRIGOYEN 568/74, UF. 74 - QUILMES - PCIA. DE BS. AS.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 7357.86,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-04T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144769/1"
+    ],
+    "scraped_at": "2026-11-30T12:47:27.374386+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:3998",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/3998",
+    "title": "CALLE 95 NRO. 2191 PISO 5 DPTO. 2 - SAN MARTIN - PROV. BS. AS.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 39598.66,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-16T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144823/1"
+    ],
+    "scraped_at": "2026-11-30T12:47:33.670587+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:3999",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/3999",
+    "title": "CALLE S/N, PARALELA a AV. DEL CENTENARIO, localidad y partido de Gral. Arenales - Prov. Bs. As.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 16053.51,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-16T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144824/1"
+    ],
+    "scraped_at": "2026-11-30T12:47:40.417175+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
     "id": "banco_ciudad:4011",
     "source": "banco_ciudad",
     "source_url": "https://subastas.bancociudad.com.ar/subasta/4011",
@@ -168,7 +182,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145159/1"
     ],
-    "scraped_at": "2026-11-29T11:21:06.551093+00:00",
+    "scraped_at": "2026-11-30T12:47:48.214620+00:00",
     "extra": {},
     "lots": [
       {
@@ -308,102 +322,6 @@
     "lot_count": 7
   },
   {
-    "id": "banco_ciudad:3998",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/3998",
-    "title": "CALLE 95 NRO. 2191 PISO 5 DPTO. 2 - SAN MARTIN - PROV. BS. AS.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 39598.66,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-16T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144823/1"
-    ],
-    "scraped_at": "2026-11-29T11:21:31.115067+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:3999",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/3999",
-    "title": "CALLE S/N, PARALELA a AV. DEL CENTENARIO, localidad y partido de Gral. Arenales - Prov. Bs. As.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 16053.51,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-16T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144824/1"
-    ],
-    "scraped_at": "2026-11-29T11:21:38.762811+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4000",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4000",
-    "title": "Calle 471 Nro. 1309, U.F. 1 esquina 8, de la localidad de City Bell, Partido de La Plata, Provincia de Buenos Aires.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 28762.54,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-16T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144825/1"
-    ],
-    "scraped_at": "2026-11-29T11:21:45.954219+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:3995",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/3995",
-    "title": "HUSARES 1550 - VILLA TESEI - HURLINGHAM - PCIA. DE BS. AS.",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 26755.85,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-04T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144771/1"
-    ],
-    "scraped_at": "2026-11-29T11:21:52.955076+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
     "id": "banco_ciudad:4010",
     "source": "banco_ciudad",
     "source_url": "https://subastas.bancociudad.com.ar/subasta/4010",
@@ -422,7 +340,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145113/1"
     ],
-    "scraped_at": "2026-11-29T11:22:00.611800+00:00",
+    "scraped_at": "2026-11-30T12:48:12.900835+00:00",
     "extra": {},
     "lots": [
       {
@@ -448,6 +366,30 @@
     "lot_count": 1
   },
   {
+    "id": "banco_ciudad:3994",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/3994",
+    "title": "PIEDRAS 612 - SALTO - PCIA. DE BS. AS.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 16053.51,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-04T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144770/1"
+    ],
+    "scraped_at": "2026-11-30T12:48:19.368381+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
     "id": "banco_ciudad:4012",
     "source": "banco_ciudad",
     "source_url": "https://subastas.bancociudad.com.ar/subasta/4012",
@@ -466,7 +408,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145267/1"
     ],
-    "scraped_at": "2026-11-29T11:22:07.470304+00:00",
+    "scraped_at": "2026-11-30T12:48:25.677495+00:00",
     "extra": {
       "market_data": {
         "source": "market_reference",
@@ -504,6 +446,88 @@
     "lot_count": 1
   },
   {
+    "id": "banco_ciudad:4001",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4001",
+    "title": "PLAYSTATIONS, CONSOLAS Y ACCESORIOS",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 341250.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-03T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144826/1"
+    ],
+    "scraped_at": "2026-11-30T12:48:32.384795+00:00",
+    "extra": {},
+    "lots": [
+      {
+        "lot_id": "bc:4001:37",
+        "lot_number": 37,
+        "title": "Av. San Martín 1101 Clorinda Formosa. Lote 38: Ruta Nacional 121 - km 5,5 - Santo Tomé - CORRIENTES Lote 39: Gunther 1160 Oberá – MISIONES Lotes 40 a 42: Av. Tulo Llamosas 9.975 Posadas - MISIONES La ",
+        "description": "",
+        "base_price": 341250.0,
+        "currency": "ARS",
+        "base_price_usd": 201.33,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4001/37"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4001:205",
+        "lot_number": 205,
+        "title": "000,00 1 UNIDAD SEGÚN DETALLE: CONSOLA NINTENDO SWITCH 64GB CONTROLES , PANTA... Dep. en garantía:",
+        "description": "",
+        "base_price": 41000.0,
+        "currency": "ARS",
+        "base_price_usd": 24.19,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4001/205"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4001:341",
+        "lot_number": 341,
+        "title": "250,00 1 UNIDAD SEGÚN DETALLE: PLAYSTATION VR2 PARA PLAYSTATION5 CONTIENE VIS... Dep. en garantía:",
+        "description": "",
+        "base_price": 68250.0,
+        "currency": "ARS",
+        "base_price_usd": 40.27,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4001/341"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
+    ],
+    "lot_count": 3
+  },
+  {
     "id": "banco_ciudad:3997",
     "source": "banco_ciudad",
     "source_url": "https://subastas.bancociudad.com.ar/subasta/3997",
@@ -522,7 +546,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144773/1"
     ],
-    "scraped_at": "2026-11-29T11:22:14.349152+00:00",
+    "scraped_at": "2026-11-30T12:48:38.868745+00:00",
     "extra": {},
     "lots": [
       {
@@ -548,49 +572,25 @@
     "lot_count": 1
   },
   {
-    "id": "banco_ciudad:3993",
+    "id": "banco_ciudad:4015",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/3993",
-    "title": "AV. HIPOLITO YRIGOYEN 568/74, UF. 74 - QUILMES - PCIA. DE BS. AS.",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4015",
+    "title": "DERECHOS FIDUCIARIOS SOBRE LA U.F. 381, BARRIO HORIZONTES AL SUR RUTA 16, KM 1,5, entre AV. NESTOR KIRCHNER Y R.P. 58 GUERNICA, PROVINCIA DE BS. AS.",
     "description": "",
     "category": "real_estate",
-    "base_price": 7357.86,
+    "base_price": 166884.0,
     "currency": "USD",
     "status": "published",
     "starts_at": null,
-    "ends_at": "2026-12-04T00:00:00",
+    "ends_at": "2026-12-18T00:00:00",
     "location": {
       "province": "CABA",
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144769/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145297/1"
     ],
-    "scraped_at": "2026-11-29T11:22:20.992718+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:3994",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/3994",
-    "title": "PIEDRAS 612 - SALTO - PCIA. DE BS. AS.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 16053.51,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-04T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144770/1"
-    ],
-    "scraped_at": "2026-11-29T11:22:28.287467+00:00",
+    "scraped_at": "2026-11-30T12:48:46.231456+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -614,7 +614,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144772/1"
     ],
-    "scraped_at": "2026-11-29T11:22:35.083821+00:00",
+    "scraped_at": "2026-11-30T12:48:52.501119+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0

@@ -1,5 +1,241 @@
 [
   {
+    "id": "banco_ciudad:4015",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4015",
+    "title": "DERECHOS FIDUCIARIOS SOBRE LA U.F. 381, BARRIO HORIZONTES AL SUR RUTA 16, KM 1,5, entre AV. NESTOR KIRCHNER Y R.P. 58 GUERNICA, PROVINCIA DE BS. AS.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 166884.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-18T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145297/1"
+    ],
+    "scraped_at": "2026-12-08T13:52:06.648238+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4023",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4023",
+    "title": "OLAYA 1282 - VILLA CRESPO - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 194300.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145306/1"
+    ],
+    "scraped_at": "2026-12-08T13:52:16.467175+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4020",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4020",
+    "title": "TROLE 223/33/35, PISO 2° DTO. E, UF. 28 - NUEVA POMPEYA - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 36615.29,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145303/1"
+    ],
+    "scraped_at": "2026-12-08T13:52:24.030586+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4016",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4016",
+    "title": "ENTRE RIOS 1824/28 - CONSTITUCION - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 391630.35,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145298/1"
+    ],
+    "scraped_at": "2026-12-08T13:52:30.889655+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4022",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4022",
+    "title": "MISIONES 90/94/98, PISO 12° DTO. A, UF. 52 - BALVANERA - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 37520.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145305/1"
+    ],
+    "scraped_at": "2026-12-08T13:52:37.599437+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:3998",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/3998",
+    "title": "CALLE 95 NRO. 2191 PISO 5 DPTO. 2 - SAN MARTIN - PROV. BS. AS.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 39598.66,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-16T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144823/1"
+    ],
+    "scraped_at": "2026-12-08T13:52:44.357358+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:3997",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/3997",
+    "title": "CONSOLAS - PS5",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 341250.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-11T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144773/1"
+    ],
+    "scraped_at": "2026-12-08T13:52:52.191127+00:00",
+    "extra": {},
+    "lots": [
+      {
+        "lot_id": "bc:3997:341",
+        "lot_number": 341,
+        "title": "250,00 CONSOLA PLAYSTATION 5 DIGITAL EDITION SONY – 1TB –CONSOLA SIN LECTO... Dep. en garantía:",
+        "description": "",
+        "base_price": 68250.0,
+        "currency": "ARS",
+        "base_price_usd": 41.11,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/3997/341"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
+    ],
+    "lot_count": 1
+  },
+  {
+    "id": "banco_ciudad:4017",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4017",
+    "title": "AV. RIVADAVIA 2446/60, PISO 4°, UF. 12 - BALVANERA - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 222105.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145299/1"
+    ],
+    "scraped_at": "2026-12-08T13:52:59.030140+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4018",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4018",
+    "title": "CERRITO 1124/26/28, PISO 3° DTO. 13, UF. 13 - RETIRO - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 126592.45,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145300/1"
+    ],
+    "scraped_at": "2026-12-08T13:53:06.275650+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
     "id": "banco_ciudad:4012",
     "source": "banco_ciudad",
     "source_url": "https://subastas.bancociudad.com.ar/subasta/4012",
@@ -18,7 +254,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145267/1"
     ],
-    "scraped_at": "2026-12-07T12:29:52.391446+00:00",
+    "scraped_at": "2026-12-08T13:53:13.215005+00:00",
     "extra": {
       "market_data": {
         "source": "market_reference",
@@ -56,6 +292,323 @@
     "lot_count": 1
   },
   {
+    "id": "banco_ciudad:4002",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4002",
+    "title": "TERRENO - 25 DE MAYO S/N° ESQUINA RIVADAVIA - SUIPACHA - PCIA. BS. AS.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 100000.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-15T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144868/1"
+    ],
+    "scraped_at": "2026-12-08T13:53:21.481824+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4025",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4025",
+    "title": "MATERIALES INFORMATICOS",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 183375.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-17T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145315/1"
+    ],
+    "scraped_at": "2026-12-08T13:53:30.202081+00:00",
+    "extra": {},
+    "lots": [
+      {
+        "lot_id": "bc:4025:103",
+        "lot_number": 103,
+        "title": "500,00 CINCO CELULARES MARCA SAMSUNG, MODELOS (4) GALAXY A04s Y GALAXY A12 Dep. en garantía:",
+        "description": "",
+        "base_price": 20700.0,
+        "currency": "ARS",
+        "base_price_usd": 12.47,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/103"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4025:108",
+        "lot_number": 108,
+        "title": "000,00 CUATRO CELULARES MARCA SAMSUNG, MODELOS (2) GALAXY A15 Y (2) GALAXY A2... Dep. en garantía:",
+        "description": "",
+        "base_price": 21600.0,
+        "currency": "ARS",
+        "base_price_usd": 13.01,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/108"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4025:123",
+        "lot_number": 123,
+        "title": "750,00 CINCO CELULARES MARCA MOTOROLA, MODELO MOTO G31. SE VENDE EN EL ESTADO... Dep. en garantía:",
+        "description": "",
+        "base_price": 24750.0,
+        "currency": "ARS",
+        "base_price_usd": 14.91,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/123"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4025:126",
+        "lot_number": 126,
+        "title": "000,00 OCHO CELULARES MARCA SAMSUNG, MODELO GALAXY A03. SE VENDE EN EL ESTADO... Dep. en garantía:",
+        "description": "",
+        "base_price": 25200.0,
+        "currency": "ARS",
+        "base_price_usd": 15.18,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/126"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4025:128",
+        "lot_number": 128,
+        "title": "250,00 CINCO CELULARES MARCA MOTOROLA, MODELO MOTO G22. SE VENDE EN EL ESTADO... Dep. en garantía:",
+        "description": "",
+        "base_price": 25650.0,
+        "currency": "ARS",
+        "base_price_usd": 15.45,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/128"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4025:183",
+        "lot_number": 183,
+        "title": "375,00 TRES COMPUTADORAS ALL IN ONE MARCA LENOVO, MODELO V310Z; UNA IMPRESORA... Dep. en garantía:",
+        "description": "",
+        "base_price": 36675.0,
+        "currency": "ARS",
+        "base_price_usd": 22.09,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/183"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
+    ],
+    "lot_count": 6
+  },
+  {
+    "id": "banco_ciudad:4019",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4019",
+    "title": "CANGAYE 1016 - VERSALLES - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 108608.26,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145302/1"
+    ],
+    "scraped_at": "2026-12-08T13:53:37.186799+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4029",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4029",
+    "title": "AUTOMOVILES",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 5250000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-17T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145353/1"
+    ],
+    "scraped_at": "2026-12-08T13:53:46.195842+00:00",
+    "extra": {},
+    "lots": [
+      {
+        "lot_id": "bc:4029:0",
+        "lot_number": 0,
+        "title": "000,00 UN AUTOMOVIL, USADO, SIN FUNCIONAR, MARCA PEUGEOT , MODELO 408ALLURE 1... Dep. en garantía:",
+        "description": "",
+        "base_price": 600000.0,
+        "currency": "ARS",
+        "base_price_usd": 361.45,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4029/0"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4029:250",
+        "lot_number": 250,
+        "title": "000,00 UNA CAMIONETA , USADA, FUNCIONANDO, MARCA CITROEN, MODELO BERLINGO FU... Dep. en garantía:",
+        "description": "",
+        "base_price": 1050000.0,
+        "currency": "ARS",
+        "base_price_usd": 632.53,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4029/250"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4029:500",
+        "lot_number": 500,
+        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA RENAULT, MODELO NUEVO MASTE... Dep. en garantía:",
+        "description": "",
+        "base_price": 1500000.0,
+        "currency": "ARS",
+        "base_price_usd": 903.61,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4029/500"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
+    ],
+    "lot_count": 3
+  },
+  {
+    "id": "banco_ciudad:4021",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4021",
+    "title": "CULPINA 87/89/91/95, PISO 1° DTO. B, UF. 7 - FLORES - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 70350.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145304/1"
+    ],
+    "scraped_at": "2026-12-08T13:53:54.883053+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:3999",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/3999",
+    "title": "CALLE S/N, PARALELA a AV. DEL CENTENARIO, localidad y partido de Gral. Arenales - Prov. Bs. As.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 16053.51,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-16T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144824/1"
+    ],
+    "scraped_at": "2026-12-08T13:54:01.750962+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
     "id": "banco_ciudad:4027",
     "source": "banco_ciudad",
     "source_url": "https://subastas.bancociudad.com.ar/subasta/4027",
@@ -74,7 +627,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145330/1"
     ],
-    "scraped_at": "2026-12-07T12:30:00.991379+00:00",
+    "scraped_at": "2026-12-08T13:54:10.525742+00:00",
     "extra": {},
     "lots": [
       {
@@ -138,37 +691,114 @@
     "lot_count": 3
   },
   {
-    "id": "banco_ciudad:4002",
+    "id": "banco_ciudad:4028",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4002",
-    "title": "TERRENO - 25 DE MAYO S/N° ESQUINA RIVADAVIA - SUIPACHA - PCIA. BS. AS.",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4028",
+    "title": "AUTOMOVILES",
     "description": "",
     "category": "real_estate",
-    "base_price": 100000.0,
-    "currency": "USD",
+    "base_price": 17250000.0,
+    "currency": "ARS",
     "status": "published",
     "starts_at": null,
-    "ends_at": "2027-01-15T00:00:00",
+    "ends_at": "2026-12-18T00:00:00",
     "location": {
       "province": "CABA",
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144868/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145341/1"
     ],
-    "scraped_at": "2026-12-07T12:30:07.451419+00:00",
+    "scraped_at": "2026-12-08T13:54:17.987711+00:00",
     "extra": {},
-    "lots": [],
-    "lot_count": 0
+    "lots": [
+      {
+        "lot_id": "bc:4028:0",
+        "lot_number": 0,
+        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA FORD, MODELO RANGER DC 4X2 ... Dep. en garantía:",
+        "description": "",
+        "base_price": 2400000.0,
+        "currency": "ARS",
+        "base_price_usd": 1445.78,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/0"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4028:250",
+        "lot_number": 250,
+        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA MERCEDES BENZ, MODELO DP SP... Dep. en garantía:",
+        "description": "",
+        "base_price": 3450000.0,
+        "currency": "ARS",
+        "base_price_usd": 2078.31,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/250"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4028:500",
+        "lot_number": 500,
+        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA FORD, MODELO RANGER DC 4X2 ... Dep. en garantía:",
+        "description": "",
+        "base_price": 2100000.0,
+        "currency": "ARS",
+        "base_price_usd": 1265.06,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/500"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4028:750",
+        "lot_number": 750,
+        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA CHEVROLET, MODELO S10 2.8 T... Dep. en garantía:",
+        "description": "",
+        "base_price": 2550000.0,
+        "currency": "ARS",
+        "base_price_usd": 1536.14,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/750"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
+    ],
+    "lot_count": 4
   },
   {
-    "id": "banco_ciudad:3998",
+    "id": "banco_ciudad:4000",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/3998",
-    "title": "CALLE 95 NRO. 2191 PISO 5 DPTO. 2 - SAN MARTIN - PROV. BS. AS.",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4000",
+    "title": "Calle 471 Nro. 1309, U.F. 1 esquina 8, de la localidad de City Bell, Partido de La Plata, Provincia de Buenos Aires.",
     "description": "",
     "category": "real_estate",
-    "base_price": 39598.66,
+    "base_price": 28762.54,
     "currency": "USD",
     "status": "published",
     "starts_at": null,
@@ -178,57 +808,9 @@
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144823/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144825/1"
     ],
-    "scraped_at": "2026-12-07T12:30:14.037790+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4021",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4021",
-    "title": "CULPINA 87/89/91/95, PISO 1° DTO. B, UF. 7 - FLORES - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 70350.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145304/1"
-    ],
-    "scraped_at": "2026-12-07T12:30:20.542210+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4016",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4016",
-    "title": "ENTRE RIOS 1824/28 - CONSTITUCION - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 391630.35,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145298/1"
-    ],
-    "scraped_at": "2026-12-07T12:30:26.952737+00:00",
+    "scraped_at": "2026-12-08T13:54:24.906161+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -252,7 +834,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145307/1"
     ],
-    "scraped_at": "2026-12-07T12:30:33.858217+00:00",
+    "scraped_at": "2026-12-08T13:54:32.009047+00:00",
     "extra": {},
     "lots": [
       {
@@ -390,587 +972,5 @@
       }
     ],
     "lot_count": 7
-  },
-  {
-    "id": "banco_ciudad:4018",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4018",
-    "title": "CERRITO 1124/26/28, PISO 3° DTO. 13, UF. 13 - RETIRO - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 126592.45,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145300/1"
-    ],
-    "scraped_at": "2026-12-07T12:30:40.824011+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4020",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4020",
-    "title": "TROLE 223/33/35, PISO 2° DTO. E, UF. 28 - NUEVA POMPEYA - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 36615.29,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145303/1"
-    ],
-    "scraped_at": "2026-12-07T12:30:47.303417+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:3999",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/3999",
-    "title": "CALLE S/N, PARALELA a AV. DEL CENTENARIO, localidad y partido de Gral. Arenales - Prov. Bs. As.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 16053.51,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-16T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144824/1"
-    ],
-    "scraped_at": "2026-12-07T12:30:53.653206+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4019",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4019",
-    "title": "CANGAYE 1016 - VERSALLES - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 108608.26,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145302/1"
-    ],
-    "scraped_at": "2026-12-07T12:31:18.530279+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4015",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4015",
-    "title": "DERECHOS FIDUCIARIOS SOBRE LA U.F. 381, BARRIO HORIZONTES AL SUR RUTA 16, KM 1,5, entre AV. NESTOR KIRCHNER Y R.P. 58 GUERNICA, PROVINCIA DE BS. AS.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 166884.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-18T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145297/1"
-    ],
-    "scraped_at": "2026-12-07T12:31:25.414956+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4029",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4029",
-    "title": "AUTOMOVILES",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 5250000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-17T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145353/1"
-    ],
-    "scraped_at": "2026-12-07T12:31:33.108844+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:4029:0",
-        "lot_number": 0,
-        "title": "000,00 UN AUTOMOVIL, USADO, SIN FUNCIONAR, MARCA PEUGEOT , MODELO 408ALLURE 1... Dep. en garantía:",
-        "description": "",
-        "base_price": 600000.0,
-        "currency": "ARS",
-        "base_price_usd": 361.45,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4029/0"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4029:250",
-        "lot_number": 250,
-        "title": "000,00 UNA CAMIONETA , USADA, FUNCIONANDO, MARCA CITROEN, MODELO BERLINGO FU... Dep. en garantía:",
-        "description": "",
-        "base_price": 1050000.0,
-        "currency": "ARS",
-        "base_price_usd": 632.53,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4029/250"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4029:500",
-        "lot_number": 500,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA RENAULT, MODELO NUEVO MASTE... Dep. en garantía:",
-        "description": "",
-        "base_price": 1500000.0,
-        "currency": "ARS",
-        "base_price_usd": 903.61,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4029/500"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 3
-  },
-  {
-    "id": "banco_ciudad:4025",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4025",
-    "title": "MATERIALES INFORMATICOS",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 183375.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-17T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145315/1"
-    ],
-    "scraped_at": "2026-12-07T12:31:56.116753+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:4025:103",
-        "lot_number": 103,
-        "title": "500,00 CINCO CELULARES MARCA SAMSUNG, MODELOS (4) GALAXY A04s Y GALAXY A12 Dep. en garantía:",
-        "description": "",
-        "base_price": 20700.0,
-        "currency": "ARS",
-        "base_price_usd": 12.47,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/103"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4025:108",
-        "lot_number": 108,
-        "title": "000,00 CUATRO CELULARES MARCA SAMSUNG, MODELOS (2) GALAXY A15 Y (2) GALAXY A2... Dep. en garantía:",
-        "description": "",
-        "base_price": 21600.0,
-        "currency": "ARS",
-        "base_price_usd": 13.01,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/108"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4025:123",
-        "lot_number": 123,
-        "title": "750,00 CINCO CELULARES MARCA MOTOROLA, MODELO MOTO G31. SE VENDE EN EL ESTADO... Dep. en garantía:",
-        "description": "",
-        "base_price": 24750.0,
-        "currency": "ARS",
-        "base_price_usd": 14.91,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/123"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4025:126",
-        "lot_number": 126,
-        "title": "000,00 OCHO CELULARES MARCA SAMSUNG, MODELO GALAXY A03. SE VENDE EN EL ESTADO... Dep. en garantía:",
-        "description": "",
-        "base_price": 25200.0,
-        "currency": "ARS",
-        "base_price_usd": 15.18,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/126"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4025:128",
-        "lot_number": 128,
-        "title": "250,00 CINCO CELULARES MARCA MOTOROLA, MODELO MOTO G22. SE VENDE EN EL ESTADO... Dep. en garantía:",
-        "description": "",
-        "base_price": 25650.0,
-        "currency": "ARS",
-        "base_price_usd": 15.45,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/128"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4025:183",
-        "lot_number": 183,
-        "title": "375,00 TRES COMPUTADORAS ALL IN ONE MARCA LENOVO, MODELO V310Z; UNA IMPRESORA... Dep. en garantía:",
-        "description": "",
-        "base_price": 36675.0,
-        "currency": "ARS",
-        "base_price_usd": 22.09,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4025/183"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 6
-  },
-  {
-    "id": "banco_ciudad:4022",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4022",
-    "title": "MISIONES 90/94/98, PISO 12° DTO. A, UF. 52 - BALVANERA - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 37520.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145305/1"
-    ],
-    "scraped_at": "2026-12-07T12:32:02.618270+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4023",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4023",
-    "title": "OLAYA 1282 - VILLA CRESPO - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 194300.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145306/1"
-    ],
-    "scraped_at": "2026-12-07T12:32:09.094011+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4017",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4017",
-    "title": "AV. RIVADAVIA 2446/60, PISO 4°, UF. 12 - BALVANERA - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 222105.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145299/1"
-    ],
-    "scraped_at": "2026-12-07T12:32:15.871838+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:3997",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/3997",
-    "title": "CONSOLAS - PS5",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 341250.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-11T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144773/1"
-    ],
-    "scraped_at": "2026-12-07T12:32:23.232643+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:3997:341",
-        "lot_number": 341,
-        "title": "250,00 CONSOLA PLAYSTATION 5 DIGITAL EDITION SONY – 1TB –CONSOLA SIN LECTO... Dep. en garantía:",
-        "description": "",
-        "base_price": 68250.0,
-        "currency": "ARS",
-        "base_price_usd": 41.11,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/3997/341"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 1
-  },
-  {
-    "id": "banco_ciudad:4028",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4028",
-    "title": "AUTOMOVILES",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 17250000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-18T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145341/1"
-    ],
-    "scraped_at": "2026-12-07T12:32:29.804376+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:4028:0",
-        "lot_number": 0,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA FORD, MODELO RANGER DC 4X2 ... Dep. en garantía:",
-        "description": "",
-        "base_price": 2400000.0,
-        "currency": "ARS",
-        "base_price_usd": 1445.78,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/0"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4028:250",
-        "lot_number": 250,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA MERCEDES BENZ, MODELO DP SP... Dep. en garantía:",
-        "description": "",
-        "base_price": 3450000.0,
-        "currency": "ARS",
-        "base_price_usd": 2078.31,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/250"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4028:500",
-        "lot_number": 500,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA FORD, MODELO RANGER DC 4X2 ... Dep. en garantía:",
-        "description": "",
-        "base_price": 2100000.0,
-        "currency": "ARS",
-        "base_price_usd": 1265.06,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/500"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4028:750",
-        "lot_number": 750,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA CHEVROLET, MODELO S10 2.8 T... Dep. en garantía:",
-        "description": "",
-        "base_price": 2550000.0,
-        "currency": "ARS",
-        "base_price_usd": 1536.14,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/750"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 4
-  },
-  {
-    "id": "banco_ciudad:4000",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4000",
-    "title": "Calle 471 Nro. 1309, U.F. 1 esquina 8, de la localidad de City Bell, Partido de La Plata, Provincia de Buenos Aires.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 28762.54,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-16T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144825/1"
-    ],
-    "scraped_at": "2026-12-07T12:32:36.109110+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
   }
 ]

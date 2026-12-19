@@ -1,27 +1,5 @@
 [
   {
-    "id": "global_remates:auction_3290",
-    "source": "global_remates",
-    "source_url": "https://www.globalremates.com.ar/AuctionDetails.aspx?id=3290",
-    "title": "Leandro E. Belich",
-    "description": "",
-    "category": "other",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [],
-    "scraped_at": "2026-12-18T09:02:01.197691+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
     "id": "global_remates:auction_3294",
     "source": "global_remates",
     "source_url": "https://www.globalremates.com.ar/AuctionDetails.aspx?id=3294",
@@ -38,7 +16,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-18T09:02:01.197809+00:00",
+    "scraped_at": "2026-12-19T08:50:14.485247+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -60,7 +38,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-18T09:02:01.197877+00:00",
+    "scraped_at": "2026-12-19T08:50:14.485374+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -82,7 +60,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-18T09:02:01.197934+00:00",
+    "scraped_at": "2026-12-19T08:50:14.485468+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -104,79 +82,29 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-18T09:02:01.198011+00:00",
+    "scraped_at": "2026-12-19T08:50:14.485568+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "global_remates:lot_42640",
+    "id": "global_remates:auction_3270",
     "source": "global_remates",
-    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42640",
-    "title": "Grupo Peñaflor IMPRESORA DE ETIQUETAS MARCA BIZZPRE...",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 15840000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-18T12:33:00",
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [
-      "https://www.globalremates.com.ar/Register/Auctions/3295/42640/3280_Lote_33.jpg"
-    ],
-    "scraped_at": "2026-12-18T09:02:01.199552+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "global_remates:lot_42645",
-    "source": "global_remates",
-    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42645",
-    "title": "Grupo Peñaflor EQUIPOS ACONDICIONADORES DE AIRE SPL...",
-    "description": "",
-    "category": "machinery",
-    "base_price": 768000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-18T12:38:00",
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [
-      "https://www.globalremates.com.ar/Register/Auctions/3295/42645/3281_lote_38(6).jpg"
-    ],
-    "scraped_at": "2026-12-18T09:02:01.199792+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "global_remates:lot_42648",
-    "source": "global_remates",
-    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42648",
-    "title": "Grupo Peñaflor LOTE DE TANQUES DE FIBRA DE VIDRIO. ...",
+    "source_url": "https://www.globalremates.com.ar/AuctionDetails.aspx?id=3270",
+    "title": "Global Rural",
     "description": "",
     "category": "real_estate",
-    "base_price": 720000.0,
+    "base_price": 0.0,
     "currency": "ARS",
     "status": "published",
     "starts_at": null,
-    "ends_at": "2026-12-18T12:42:00",
+    "ends_at": null,
     "location": {
       "province": "",
       "city": ""
     },
-    "images": [
-      "https://www.globalremates.com.ar/Register/Auctions/3295/42648/3281_lote_42(10).jpg"
-    ],
-    "scraped_at": "2026-12-18T09:02:01.199942+00:00",
+    "images": [],
+    "scraped_at": "2026-12-19T08:50:14.485636+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -200,7 +128,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3297/42652/3297_Lote_01.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.200131+00:00",
+    "scraped_at": "2026-12-19T08:50:14.489256+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -224,7 +152,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3297/42653/3297_Lote_02.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.200290+00:00",
+    "scraped_at": "2026-12-19T08:50:14.489490+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -248,7 +176,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3297/42654/3297_Lote_03.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.200445+00:00",
+    "scraped_at": "2026-12-19T08:50:14.489707+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -272,7 +200,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3297/42655/3297_Lote_04.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.200598+00:00",
+    "scraped_at": "2026-12-19T08:50:14.489954+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -296,7 +224,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3296/42651/3296_Lote_01.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.200728+00:00",
+    "scraped_at": "2026-12-19T08:50:14.490168+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -320,79 +248,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3270/42380/3257_Lote_01.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.200862+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "global_remates:lot_42656",
-    "source": "global_remates",
-    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42656",
-    "title": "Transpa TOYOTA HILUX DC 4X4 DX PACK ELECTRIC... Pablomartin",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 11000000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-23T12:01:00",
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [
-      "https://www.globalremates.com.ar/Register/Auctions/3298/42656/3298_Lote_37.jpg"
-    ],
-    "scraped_at": "2026-12-18T09:02:01.201000+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "global_remates:lot_42657",
-    "source": "global_remates",
-    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42657",
-    "title": "Transpa TOYOTA HILUX DC 4X4 DX PACK ELECTRIC... Pablomartin",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 11000000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-23T12:02:00",
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [
-      "https://www.globalremates.com.ar/Register/Auctions/3298/42657/3298_Lote_38.jpg"
-    ],
-    "scraped_at": "2026-12-18T09:02:01.201144+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "global_remates:lot_42658",
-    "source": "global_remates",
-    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42658",
-    "title": "Transpa TOYOTA HILUX DC 4X4 DX PACK ELECTRIC...",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 8000000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-23T12:03:00",
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [
-      "https://www.globalremates.com.ar/Register/Auctions/3298/42658/3298_Lote_39.jpg"
-    ],
-    "scraped_at": "2026-12-18T09:02:01.201282+00:00",
+    "scraped_at": "2026-12-19T08:50:14.490391+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -416,7 +272,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3299/42660/3299_Lote_02.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.201451+00:00",
+    "scraped_at": "2026-12-19T08:50:14.490609+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -440,7 +296,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3299/42661/3299_Lote_03.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.201609+00:00",
+    "scraped_at": "2026-12-19T08:50:14.490881+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -464,7 +320,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3299/42662/3299_Lote_04.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.201758+00:00",
+    "scraped_at": "2026-12-19T08:50:14.491131+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -488,7 +344,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3300/42663/3289_Lote_33.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.201896+00:00",
+    "scraped_at": "2026-12-19T08:50:14.491360+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -512,7 +368,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3300/42665/3289_Lote_35.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.202033+00:00",
+    "scraped_at": "2026-12-19T08:50:14.491575+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -536,7 +392,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3300/42667/3289_Lote_37.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.202183+00:00",
+    "scraped_at": "2026-12-19T08:50:14.491819+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -560,7 +416,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3306/42708/3306_Lote_02.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.202359+00:00",
+    "scraped_at": "2026-12-19T08:50:14.492136+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -584,7 +440,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3306/42711/3306_Lote_06.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.202561+00:00",
+    "scraped_at": "2026-12-19T08:50:14.492809+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -608,7 +464,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3306/42718/3306_Lote_17.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.202730+00:00",
+    "scraped_at": "2026-12-19T08:50:14.493162+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -632,7 +488,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3306/42722/3306_Lote_25.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.202860+00:00",
+    "scraped_at": "2026-12-19T08:50:14.493375+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -656,7 +512,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42694/3305_Lote_06.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.203019+00:00",
+    "scraped_at": "2026-12-19T08:50:14.493563+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -680,7 +536,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42695/3305_Lote_07.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.203174+00:00",
+    "scraped_at": "2026-12-19T08:50:14.493795+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -704,7 +560,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42696/3305_Lote_08.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.203314+00:00",
+    "scraped_at": "2026-12-19T08:50:14.493974+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -728,7 +584,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42698/3305_Lote_10.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.203456+00:00",
+    "scraped_at": "2026-12-19T08:50:14.494132+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -752,7 +608,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42704/3305_Lote_16.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.203597+00:00",
+    "scraped_at": "2026-12-19T08:50:14.494282+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -776,7 +632,79 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42705/3305_Lote_17.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.203733+00:00",
+    "scraped_at": "2026-12-19T08:50:14.494459+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "global_remates:lot_42656",
+    "source": "global_remates",
+    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42656",
+    "title": "Transpa TOYOTA HILUX DC 4X4 DX PACK ELECTRIC... Pablomartin",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 11000000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-12T12:37:00",
+    "location": {
+      "province": "",
+      "city": ""
+    },
+    "images": [
+      "https://www.globalremates.com.ar/Register/Auctions/3298/42656/3298_Lote_37.jpg"
+    ],
+    "scraped_at": "2026-12-19T08:50:14.494698+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "global_remates:lot_42657",
+    "source": "global_remates",
+    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42657",
+    "title": "Transpa TOYOTA HILUX DC 4X4 DX PACK ELECTRIC... Pablomartin",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 11000000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-12T12:38:00",
+    "location": {
+      "province": "",
+      "city": ""
+    },
+    "images": [
+      "https://www.globalremates.com.ar/Register/Auctions/3298/42657/3298_Lote_38.jpg"
+    ],
+    "scraped_at": "2026-12-19T08:50:14.494931+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "global_remates:lot_42658",
+    "source": "global_remates",
+    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42658",
+    "title": "Transpa TOYOTA HILUX DC 4X4 DX PACK ELECTRIC...",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 8000000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-12T12:39:00",
+    "location": {
+      "province": "",
+      "city": ""
+    },
+    "images": [
+      "https://www.globalremates.com.ar/Register/Auctions/3298/42658/3298_Lote_39.jpg"
+    ],
+    "scraped_at": "2026-12-19T08:50:14.495151+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -800,7 +728,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3301/42669/3301_Lote_02.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.203866+00:00",
+    "scraped_at": "2026-12-19T08:50:14.495385+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -824,7 +752,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3301/42671/3301_Lote_04.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.203996+00:00",
+    "scraped_at": "2026-12-19T08:50:14.495604+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -848,7 +776,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3301/42672/3301_Lote_05.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.204138+00:00",
+    "scraped_at": "2026-12-19T08:50:14.495831+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -872,7 +800,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3302/42674/3302_Lote_07.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.204268+00:00",
+    "scraped_at": "2026-12-19T08:50:14.496457+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -896,7 +824,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3302/42676/3302_Lote_09.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.204397+00:00",
+    "scraped_at": "2026-12-19T08:50:14.496780+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -920,7 +848,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3302/42678/3302_Lote_11.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.204527+00:00",
+    "scraped_at": "2026-12-19T08:50:14.497019+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -944,7 +872,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3303/42680/3303_Lote_13.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.204655+00:00",
+    "scraped_at": "2026-12-19T08:50:14.497189+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -968,7 +896,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3303/42682/3303_Lote_15.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.204789+00:00",
+    "scraped_at": "2026-12-19T08:50:14.497332+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -992,7 +920,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3303/42684/3303_Lote_17.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.204922+00:00",
+    "scraped_at": "2026-12-19T08:50:14.497471+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -1016,7 +944,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3304/42685/3304_Lote_18.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.205062+00:00",
+    "scraped_at": "2026-12-19T08:50:14.497615+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -1040,7 +968,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3304/42687/3304_Lote_20.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.205193+00:00",
+    "scraped_at": "2026-12-19T08:50:14.497842+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -1064,7 +992,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3304/42688/3304_Lote_21.jpg"
     ],
-    "scraped_at": "2026-12-18T09:02:01.205327+00:00",
+    "scraped_at": "2026-12-19T08:50:14.498059+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0

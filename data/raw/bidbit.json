@@ -1,6 +1,6 @@
 [
   {
-    "id": "bidbit:78393675",
+    "id": "bidbit:24952723",
     "source": "bidbit",
     "source_url": "https://www.bidbit.ar/pages/auctioneers",
     "title": "Martilleros Públicos",
@@ -27,22 +27,22 @@
       "https://www.bidbit.ar/booking/images/pages/auctioneers/martilleros-usandizaga.png",
       "https://storage.googleapis.com/bidbit_pages/home/cace.svg"
     ],
-    "scraped_at": "2026-12-18T09:02:07.918092+00:00",
+    "scraped_at": "2026-12-19T08:50:26.284196+00:00",
     "extra": {
       "documents": [
-        "data/documents/bidbit/bidbit:78393675_pdf_1aebb44c.pdf",
-        "data/documents/bidbit/bidbit:78393675_condition_report_68ca363d.pdf"
+        "data/documents/bidbit/bidbit:24952723_pdf_1aebb44c.pdf",
+        "data/documents/bidbit/bidbit:24952723_condition_report_68ca363d.pdf"
       ]
     },
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "bidbit:59240",
+    "id": "bidbit:59389",
     "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59240",
-    "title": "VOLKSWAGEN VOLKSWAGEN VENTO 2.0L ...",
-    "description": "Unidad que a simple vista presenta un aparente buen estado general y adecuada conservación estética. La carrocería e interiores exhiben alineación visual correcta con leves signos de uso acordes a su recorrido. No se aprecian deformaciones estructurales mayores en los sectores inspeccionados.",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59389",
+    "title": "TOYOTA HILUX 4X4 CABINA DOBLE DX ...",
+    "description": "Unidad que a simple vista presenta un estado general regular con signos evidentes de uso laboral. La carrocería exhibe detalles estéticos exteriores propios del trabajo, mientras que el habitáculo muestra desgaste y detalles puntuales de desarme o faltantes plásticos. El vano motor se aprecia visualmente completo y con su acumulador instalado.",
     "category": "vehicles",
     "base_price": 0.0,
     "currency": "ARS",
@@ -54,239 +54,38 @@
       "city": "Google Maps Estado"
     },
     "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_59a3188d-f115-4a67-abc2-3cc9c292cb4f.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_c8191161-1b0a-41d7-95c0-1f84837d141e.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_c4847cfe-8ac8-493c-8f92-9821b27f7739.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_8b7703a0-1c4f-468d-ac10-4fdf2a89c69f.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_bc65d1b5-4299-4d94-81f2-bc494281c638.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_bfe12b68-b744-49eb-bda0-a050c7e2750e.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_f643d922-7106-4b10-bdcc-93511ca1f961.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_07b21294-19bb-49ef-9e6e-ee937b28034d.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_dfaf7bbb-4431-47af-90c0-abb648df76ae.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/large_8ce93535-ac8d-4dbc-b2db-8acb8cddf389.webp"
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_6fa98c67-12cf-4f49-85fb-2a8089f707d1.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_7455aae9-51aa-45e4-9126-6dc9e20dd77d.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_d15c896d-eb13-4e57-a01e-1b6e27f931be.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_a3a31e12-5c05-4ea7-a8cc-e509de20756b.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_f7c852de-76f4-4cba-84c3-3ea58a437074.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_2e975406-1816-4b3e-8760-842e21128a83.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_54154e81-9d36-497f-964c-b2a4249e4c74.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_b692e6ca-94bf-45db-a049-29ed88097323.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_e0d2648e-7712-4ba8-8acd-2e305c537b1d.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59389/large_020b76e9-663e-45ba-bf7a-87852104bb0e.webp"
     ],
-    "scraped_at": "2026-12-18T09:02:16.126358+00:00",
+    "scraped_at": "2026-12-19T08:50:34.313031+00:00",
     "extra": {
       "documents": [
-        "data/documents/bidbit/bidbit:59240_pdf_7104a8bf.pdf",
-        "data/documents/bidbit/bidbit:59240_pdf_a8eabc92.pdf",
-        "data/documents/bidbit/bidbit:59240_pdf_2826c30d.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:1",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/1f5e9471-8459-45de-bbdd-27b63f6a2208",
-    "title": "Subasta Industrial: Tanque de Almacenamiento",
-    "description": "🚀 Oferta de Forma Responsable: En BidBit, promovemos subastas transparentes y responsables. Toda oferta realizada es vinculante e irrevocable. El incumplimiento por parte del comprador implica penalidades como la pérdida total de la garantía de cumplimiento y otros pagos realizados, la inhabilitación para futuras subastas, el reporte de la deuda a Veraz y el cobro de los gastos generados. 📝 Participar implica aceptar plenamente los Términos y Condiciones . Gracias por participar.",
-    "category": "real_estate",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": ""
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
-      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg",
-      "https://storage.googleapis.com/bidbit_pages/home/sellos_iram.png"
-    ],
-    "scraped_at": "2026-12-18T09:02:25.293559+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:1_pdf_8ffd6c48.pdf",
-        "data/documents/bidbit/bidbit:1_pdf_0c238cd2.pdf",
-        "data/documents/bidbit/bidbit:1_pdf_112f3592.pdf"
+        "data/documents/bidbit/bidbit:59389_pdf_0ff9aa90.pdf",
+        "data/documents/bidbit/bidbit:59389_pdf_54412d2a.pdf",
+        "data/documents/bidbit/bidbit:59389_pdf_1aebb44c.pdf"
       ],
-      "premium_info": {
-        "is_premium": true,
-        "premium_type": "factory",
-        "premium_types": [
-          "factory"
-        ],
-        "confidence": 0.3,
-        "why_premium": "Detected: factory"
-      },
-      "is_opportunity": true,
-      "opportunity_reason": "factory"
+      "market_data": {
+        "source": "market_reference",
+        "keyword_match": "hilux",
+        "min_usd": 15000,
+        "max_usd": 55000,
+        "typical_usd": 30000,
+        "category": "vehicles"
+      }
     },
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "bidbit:957",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/957c61ce-8231-46bb-a7a3-c13155a782d8",
-    "title": "Vehículos | Ejecucion Prendaria Supervielle",
-    "description": "🚀 Oferta de Forma Responsable: En BidBit, promovemos subastas transparentes y responsables. Toda oferta realizada es vinculante e irrevocable. El incumplimiento por parte del comprador implica penalidades como la pérdida total de la garantía de cumplimiento y otros pagos realizados, la inhabilitación para futuras subastas, el reporte de la deuda a Veraz y el cobro de los gastos generados. 📝 Participar implica aceptar plenamente los Términos y Condiciones . Gracias por participar.",
-    "category": "real_estate",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-16T00:00:00",
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Vivo"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59240/medium_e8e95de4-5984-439e-b3b5-47d51442f33b.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59654/medium_a77f354d-94e1-4e17-9752-0c61bcdf5a6e.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/57828/medium_d5ae195d-01b6-4aa3-9dd1-c190718b72a1.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/57275/medium_ab733733-f63a-471a-8975-0098070afdfc.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59216/medium_9cfc8d9c-b4ee-4c8d-be26-bb2010eaab30.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/medium_29e6a0a9-3f1d-469d-81ce-b6337fc78cc4.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59239/medium_a46a30a5-8f69-4baf-afc7-f357545463e3.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59215/medium_a05e6c45-be1a-4c80-a454-7ef2c95221bf.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58284/medium_bbd50bf6-2734-458f-bdba-2ba2fd679c0a.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59214/medium_ed88f60d-3f32-4a17-9402-45b09d9ffbbd.webp"
-    ],
-    "scraped_at": "2026-12-18T09:02:33.297142+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:957_pdf_7104a8bf.pdf",
-        "data/documents/bidbit/bidbit:957_pdf_a8eabc92.pdf",
-        "data/documents/bidbit/bidbit:957_pdf_a8eabc92.pdf"
-      ],
-      "premium_info": {
-        "is_premium": true,
-        "premium_type": "bankruptcy",
-        "premium_types": [
-          "bankruptcy"
-        ],
-        "confidence": 0.3,
-        "why_premium": "Detected: bankruptcy"
-      },
-      "is_opportunity": true,
-      "opportunity_reason": "bankruptcy"
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:019",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/019a78f8-8eb4-4d52-b2b7-c804532d2252",
-    "title": "Gran Subasta de Autopartes p/ Mayor",
-    "description": "Stock de repuestos de encendido multimarca. La subasta incluye bujías, bobinas y cables con múltiples equivalencias para distintos modelos de autos. Consultá el catálogo y verificá la compatibilidad por código de pieza antes de ofertar.",
-    "category": "real_estate",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": ""
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59397/medium_96781e93-29dd-42fa-9860-73bf61a017c6.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59398/medium_1f07fe6a-bc45-4f54-8321-7643e26ffb52.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/medium_67c9d0b9-8cfe-4e29-8da6-33b34d460b7f.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59400/medium_41ff8337-4ef9-4fd7-892e-09b89ef2a433.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/medium_93369ee4-df2c-4581-9bf9-7acc58ae0b75.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59403/medium_bfe7bede-894d-4fa3-b737-9150f7383e9d.webp",
-      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
-      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg",
-      "https://storage.googleapis.com/bidbit_pages/home/sellos_iram.png"
-    ],
-    "scraped_at": "2026-12-18T09:02:42.186089+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:019_pdf_fef037c5.pdf",
-        "data/documents/bidbit/bidbit:019_pdf_08532456.pdf",
-        "data/documents/bidbit/bidbit:019_pdf_1eb3fe32.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:7",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/7f98bab6-b3b1-4f9b-8955-2319ca1a4920",
-    "title": "Autopartes originales Toyota",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": ""
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/58984/medium_b5267c8e-df7f-41ae-8bdf-a46cfa756051.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58985/medium_69c3d188-0fec-406c-bfd9-03f93d7a9d38.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58986/medium_c0d2c383-1ffa-4393-9f29-b8d91361499a.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/medium_dc995073-4070-49d7-a492-a2e68bfc405a.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58988/medium_bee800f8-b0db-4ede-ba73-72bba9a8e210.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58989/medium_4c1a3106-053b-40f0-8073-0dc1e8d33469.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58990/medium_fb74c211-226e-48e3-8e58-3b5b10caf0c5.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58991/medium_556db973-1b85-40d0-8820-468229fd6fce.webp",
-      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
-      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg"
-    ],
-    "scraped_at": "2026-12-18T09:02:51.275703+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:7_pdf_c1645163.pdf",
-        "data/documents/bidbit/bidbit:7_pdf_785d0e60.pdf",
-        "data/documents/bidbit/bidbit:7_pdf_f32f0ff0.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:87630028",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/bf262ff3-bceb-4c3e-a065-33f780966b23",
-    "title": "Autopartes originales Renault",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": ""
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59360/medium_2a965f96-0e50-42c5-82a5-a2b60c180b4b.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59364/medium_2d67752c-9435-419e-a8dc-05b8a7d8caaa.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59365/medium_342f408c-98b4-4ca8-b03d-103ed335fac2.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59366/medium_552632c4-6b4a-4a14-9f0b-f409bc274219.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59367/medium_f319b6d0-1d89-47dc-97d2-c3188e5086dc.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59368/medium_924ce026-44da-4ccb-987a-383cfeca4c54.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59370/medium_2a176610-f9ea-40fa-943d-6ffd77febb29.webp",
-      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
-      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg",
-      "https://storage.googleapis.com/bidbit_pages/home/sellos_iram.png"
-    ],
-    "scraped_at": "2026-12-18T09:03:00.375215+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:87630028_pdf_d7c4e4d9.pdf",
-        "data/documents/bidbit/bidbit:87630028_pdf_6264fe0c.pdf",
-        "data/documents/bidbit/bidbit:87630028_pdf_6c5241ac.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:37989049",
+    "id": "bidbit:28260754",
     "source": "bidbit",
     "source_url": "https://www.bidbit.ar/profile/bidbit/adac0d30-cf4e-4503-a895-b27f5baee2ed",
     "title": "Renovación de Flota | PickUp",
@@ -313,12 +112,12 @@
       "https://storage.googleapis.com/bidbit-documents/lots/59389/medium_954c747f-e6c0-4b98-89a4-94f6d173fd3c.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/59391/medium_d9d93806-fa61-42e4-90ea-e01e648491b3.webp"
     ],
-    "scraped_at": "2026-12-18T09:03:08.379826+00:00",
+    "scraped_at": "2026-12-19T08:50:42.317246+00:00",
     "extra": {
       "documents": [
-        "data/documents/bidbit/bidbit:37989049_pdf_0ff9aa90.pdf",
-        "data/documents/bidbit/bidbit:37989049_pdf_54412d2a.pdf",
-        "data/documents/bidbit/bidbit:37989049_pdf_54412d2a.pdf"
+        "data/documents/bidbit/bidbit:28260754_pdf_0ff9aa90.pdf",
+        "data/documents/bidbit/bidbit:28260754_pdf_54412d2a.pdf",
+        "data/documents/bidbit/bidbit:28260754_pdf_54412d2a.pdf"
       ],
       "is_opportunity": true,
       "opportunity_reason": "fleet",
@@ -331,6 +130,215 @@
         "confidence": 0.6,
         "why_premium": "Detected: fleet"
       }
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "bidbit:1",
+    "source": "bidbit",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/1f5e9471-8459-45de-bbdd-27b63f6a2208",
+    "title": "Subasta Industrial: Tanque de Almacenamiento",
+    "description": "🚀 Oferta de Forma Responsable: En BidBit, promovemos subastas transparentes y responsables. Toda oferta realizada es vinculante e irrevocable. El incumplimiento por parte del comprador implica penalidades como la pérdida total de la garantía de cumplimiento y otros pagos realizados, la inhabilitación para futuras subastas, el reporte de la deuda a Veraz y el cobro de los gastos generados. 📝 Participar implica aceptar plenamente los Términos y Condiciones . Gracias por participar.",
+    "category": "vehicles",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": null,
+    "location": {
+      "province": "Buenos Aires",
+      "city": ""
+    },
+    "images": [
+      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
+      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg",
+      "https://storage.googleapis.com/bidbit_pages/home/sellos_iram.png"
+    ],
+    "scraped_at": "2026-12-19T08:50:51.557586+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/bidbit/bidbit:1_pdf_8ffd6c48.pdf",
+        "data/documents/bidbit/bidbit:1_pdf_0c238cd2.pdf",
+        "data/documents/bidbit/bidbit:1_pdf_112f3592.pdf"
+      ],
+      "premium_info": {
+        "is_premium": true,
+        "premium_type": "factory",
+        "premium_types": [
+          "factory"
+        ],
+        "confidence": 0.3,
+        "why_premium": "Detected: factory"
+      },
+      "is_opportunity": true,
+      "opportunity_reason": "factory"
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "bidbit:20941705",
+    "source": "bidbit",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/bf262ff3-bceb-4c3e-a065-33f780966b23",
+    "title": "Autopartes originales Renault",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": null,
+    "location": {
+      "province": "Buenos Aires",
+      "city": ""
+    },
+    "images": [
+      "https://storage.googleapis.com/bidbit-documents/lots/59360/medium_2a965f96-0e50-42c5-82a5-a2b60c180b4b.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59364/medium_2d67752c-9435-419e-a8dc-05b8a7d8caaa.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59365/medium_342f408c-98b4-4ca8-b03d-103ed335fac2.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59366/medium_552632c4-6b4a-4a14-9f0b-f409bc274219.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59367/medium_f319b6d0-1d89-47dc-97d2-c3188e5086dc.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59368/medium_924ce026-44da-4ccb-987a-383cfeca4c54.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59370/medium_2a176610-f9ea-40fa-943d-6ffd77febb29.webp",
+      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
+      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg",
+      "https://storage.googleapis.com/bidbit_pages/home/sellos_iram.png"
+    ],
+    "scraped_at": "2026-12-19T08:51:00.722604+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/bidbit/bidbit:20941705_pdf_d7c4e4d9.pdf",
+        "data/documents/bidbit/bidbit:20941705_pdf_6264fe0c.pdf",
+        "data/documents/bidbit/bidbit:20941705_pdf_6c5241ac.pdf"
+      ]
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "bidbit:7",
+    "source": "bidbit",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/7f98bab6-b3b1-4f9b-8955-2319ca1a4920",
+    "title": "Autopartes originales Toyota",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": null,
+    "location": {
+      "province": "Buenos Aires",
+      "city": ""
+    },
+    "images": [
+      "https://storage.googleapis.com/bidbit-documents/lots/58984/medium_b5267c8e-df7f-41ae-8bdf-a46cfa756051.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/58985/medium_69c3d188-0fec-406c-bfd9-03f93d7a9d38.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/58986/medium_c0d2c383-1ffa-4393-9f29-b8d91361499a.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/58987/medium_dc995073-4070-49d7-a492-a2e68bfc405a.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/58988/medium_bee800f8-b0db-4ede-ba73-72bba9a8e210.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/58989/medium_4c1a3106-053b-40f0-8073-0dc1e8d33469.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/58990/medium_fb74c211-226e-48e3-8e58-3b5b10caf0c5.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/58991/medium_556db973-1b85-40d0-8820-468229fd6fce.webp",
+      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
+      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg"
+    ],
+    "scraped_at": "2026-12-19T08:51:09.963985+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/bidbit/bidbit:7_pdf_c1645163.pdf",
+        "data/documents/bidbit/bidbit:7_pdf_785d0e60.pdf",
+        "data/documents/bidbit/bidbit:7_pdf_f32f0ff0.pdf"
+      ]
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "bidbit:019",
+    "source": "bidbit",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/019a78f8-8eb4-4d52-b2b7-c804532d2252",
+    "title": "Gran Subasta de Autopartes p/ Mayor",
+    "description": "Stock de repuestos de encendido multimarca. La subasta incluye bujías, bobinas y cables con múltiples equivalencias para distintos modelos de autos. Consultá el catálogo y verificá la compatibilidad por código de pieza antes de ofertar.",
+    "category": "vehicles",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": null,
+    "location": {
+      "province": "Buenos Aires",
+      "city": ""
+    },
+    "images": [
+      "https://storage.googleapis.com/bidbit-documents/lots/59397/medium_96781e93-29dd-42fa-9860-73bf61a017c6.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59398/medium_1f07fe6a-bc45-4f54-8321-7643e26ffb52.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59399/medium_67c9d0b9-8cfe-4e29-8da6-33b34d460b7f.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59400/medium_41ff8337-4ef9-4fd7-892e-09b89ef2a433.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59402/medium_93369ee4-df2c-4581-9bf9-7acc58ae0b75.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59403/medium_bfe7bede-894d-4fa3-b737-9150f7383e9d.webp",
+      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
+      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg",
+      "https://storage.googleapis.com/bidbit_pages/home/sellos_iram.png"
+    ],
+    "scraped_at": "2026-12-19T08:51:18.968345+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/bidbit/bidbit:019_pdf_fef037c5.pdf",
+        "data/documents/bidbit/bidbit:019_pdf_08532456.pdf",
+        "data/documents/bidbit/bidbit:019_pdf_1eb3fe32.pdf"
+      ]
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "bidbit:957",
+    "source": "bidbit",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/957c61ce-8231-46bb-a7a3-c13155a782d8",
+    "title": "Vehículos | Ejecucion Prendaria Supervielle",
+    "description": "🚀 Oferta de Forma Responsable: En BidBit, promovemos subastas transparentes y responsables. Toda oferta realizada es vinculante e irrevocable. El incumplimiento por parte del comprador implica penalidades como la pérdida total de la garantía de cumplimiento y otros pagos realizados, la inhabilitación para futuras subastas, el reporte de la deuda a Veraz y el cobro de los gastos generados. 📝 Participar implica aceptar plenamente los Términos y Condiciones . Gracias por participar.",
+    "category": "vehicles",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-16T00:00:00",
+    "location": {
+      "province": "Buenos Aires",
+      "city": "Vivo"
+    },
+    "images": [
+      "https://storage.googleapis.com/bidbit-documents/lots/59240/medium_e8e95de4-5984-439e-b3b5-47d51442f33b.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59654/medium_a77f354d-94e1-4e17-9752-0c61bcdf5a6e.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/57828/medium_d5ae195d-01b6-4aa3-9dd1-c190718b72a1.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/57275/medium_ab733733-f63a-471a-8975-0098070afdfc.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59216/medium_9cfc8d9c-b4ee-4c8d-be26-bb2010eaab30.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59211/medium_29e6a0a9-3f1d-469d-81ce-b6337fc78cc4.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59239/medium_a46a30a5-8f69-4baf-afc7-f357545463e3.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59215/medium_a05e6c45-be1a-4c80-a454-7ef2c95221bf.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/58284/medium_bbd50bf6-2734-458f-bdba-2ba2fd679c0a.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59214/medium_ed88f60d-3f32-4a17-9402-45b09d9ffbbd.webp"
+    ],
+    "scraped_at": "2026-12-19T08:51:26.973162+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/bidbit/bidbit:957_pdf_7104a8bf.pdf",
+        "data/documents/bidbit/bidbit:957_pdf_a8eabc92.pdf",
+        "data/documents/bidbit/bidbit:957_pdf_a8eabc92.pdf"
+      ],
+      "premium_info": {
+        "is_premium": true,
+        "premium_type": "bankruptcy",
+        "premium_types": [
+          "bankruptcy"
+        ],
+        "confidence": 0.3,
+        "why_premium": "Detected: bankruptcy"
+      },
+      "is_opportunity": true,
+      "opportunity_reason": "bankruptcy"
     },
     "lots": [],
     "lot_count": 0
@@ -363,7 +371,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/58577/medium_14c5488d-4d10-46e4-8474-1db1093d6376.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/58605/medium_ea908d7a-c2dd-4a20-82d8-5904dbfdfcc9.webp"
     ],
-    "scraped_at": "2026-12-18T09:03:16.382574+00:00",
+    "scraped_at": "2026-12-19T08:51:34.978491+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:9506_pdf_fa98cda9.pdf",
@@ -409,7 +417,7 @@
       "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg",
       "https://storage.googleapis.com/bidbit_pages/home/sellos_iram.png"
     ],
-    "scraped_at": "2026-12-18T09:03:24.386009+00:00",
+    "scraped_at": "2026-12-19T08:51:42.984036+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:3_pdf_3969218e.pdf",
@@ -467,7 +475,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/59238/medium_a69f3330-cdea-48e2-a630-07cc53bbe4a9.webp",
       "https://storage.googleapis.com/bidbit_pages/home/cace.svg"
     ],
-    "scraped_at": "2026-12-18T09:03:32.389530+00:00",
+    "scraped_at": "2026-12-19T08:51:50.988870+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:33223407_pdf_c12e3d8a.pdf",
@@ -514,7 +522,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/58911/medium_9fc113dc-7efb-4417-9a25-92918af184cb.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/58895/medium_16a89b53-6d66-43af-ab86-f47713caf9dc.webp"
     ],
-    "scraped_at": "2026-12-18T09:03:40.392851+00:00",
+    "scraped_at": "2026-12-19T08:51:58.993857+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:414_pdf_53d65625.pdf",
@@ -548,7 +556,7 @@
       "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg",
       "https://storage.googleapis.com/bidbit_pages/home/sellos_iram.png"
     ],
-    "scraped_at": "2026-12-18T09:03:48.396144+00:00",
+    "scraped_at": "2026-12-19T08:52:06.997412+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:6_pdf_4a7533e6.pdf",
@@ -560,271 +568,46 @@
     "lot_count": 0
   },
   {
-    "id": "bidbit:46033374",
+    "id": "bidbit:59396",
     "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/aed367ae-f26b-4df2-931c-386683b16fcc",
-    "title": "PickUp y Flota Pesada",
-    "description": "🚀 Oferta de Forma Responsable: En BidBit, promovemos subastas transparentes y responsables. Toda oferta realizada es vinculante e irrevocable. El incumplimiento por parte del comprador implica penalidades como la pérdida total de la garantía de cumplimiento y otros pagos realizados, la inhabilitación para futuras subastas, el reporte de la deuda a Veraz y el cobro de los gastos generados. 📝 Participar implica aceptar plenamente los Términos y Condiciones . Gracias por participar.",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59396",
+    "title": "FORD FIESTA MAX 1.4L EDGE P...",
+    "description": "Unidad que a simple vista presenta un aparente buen estado general de conservación, conservando su alineación original exterior. Se aprecian detalles estéticos menores de uso tales como opacidad en ópticas delanteras y marcas leves en paragolpes. El habitáculo evidencia desgaste habitual por uso, presentándose completo visualmente.",
     "category": "vehicles",
     "base_price": 0.0,
     "currency": "ARS",
     "status": "published",
     "starts_at": null,
-    "ends_at": "2026-11-24T00:00:00",
+    "ends_at": null,
     "location": {
       "province": "Buenos Aires",
-      "city": ""
+      "city": "Google Maps Estado"
     },
     "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/58566/medium_269ca750-2a03-4de2-807b-849eb5c1cb2a.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58568/medium_a93bc55e-acb8-4760-b7e4-f528170d1132.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58575/medium_ed7ed198-837c-4be7-a6a8-9e160d2949d4.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58574/medium_9ed20b23-fc7f-4276-8c32-4eea557d9946.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58567/medium_bac4bd03-e79b-495b-840c-661348d888b0.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58903/medium_29762c23-cd8d-4085-b532-5e96a708cd96.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58976/medium_e1bbfc2f-5d93-4581-a799-eb08fbb4c471.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58979/medium_75d5b0e7-005f-4bb2-a320-1849d0746045.webp",
-      "https://storage.googleapis.com/bidbit_pages/home/cace.svg",
-      "https://storage.googleapis.com/bidbit_pages/home/afip-data-fiscal.jpg"
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_5f1228c4-5b8e-4559-b9ca-6f2b768eb9e2.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_3ba1a595-a28f-4169-9904-24ef1fbcc7d0.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_36be4907-f5ed-4300-9d24-cc8e1e1639c0.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_41bed1c0-6ae9-45b6-8901-1bbe8cd811e2.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_7915f0f2-6335-44b0-b3bf-93650b555d70.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_cb5e4ede-675b-4a3e-ab92-ed27d773253c.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_28514ffe-243b-41cd-a256-c366d7417a68.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_7bd257e6-388f-4d8e-8dc1-a2f6a33ddb3c.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_752c833e-a582-4a70-a567-fd7fc289fbe8.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59396/large_11a80f62-7205-4c46-8a87-9a7b7fd71c86.webp"
     ],
-    "scraped_at": "2026-12-18T09:03:56.597107+00:00",
+    "scraped_at": "2026-12-19T08:52:15.025197+00:00",
     "extra": {
       "documents": [
-        "data/documents/bidbit/bidbit:46033374_pdf_ea23bf61.pdf",
-        "data/documents/bidbit/bidbit:46033374_pdf_8e0b7683.pdf"
+        "data/documents/bidbit/bidbit:59396_pdf_0ff9aa90.pdf",
+        "data/documents/bidbit/bidbit:59396_pdf_54412d2a.pdf",
+        "data/documents/bidbit/bidbit:59396_pdf_1aebb44c.pdf"
       ],
-      "premium_info": {
-        "is_premium": true,
-        "premium_type": "fleet",
-        "premium_types": [
-          "fleet"
-        ],
-        "confidence": 0.3,
-        "why_premium": "Detected: fleet"
-      },
-      "is_opportunity": true,
-      "opportunity_reason": "fleet"
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:62398611",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/ac75c617-65fb-4c75-8b61-f0c4c0faf8a6",
-    "title": "Ejecución Prendaria Noviembre Supervielle",
-    "description": "🚀 Oferta de Forma Responsable: En BidBit, promovemos subastas transparentes y responsables. Toda oferta realizada es vinculante e irrevocable. El incumplimiento por parte del comprador implica penalidades como la pérdida total de la garantía de cumplimiento y otros pagos realizados, la inhabilitación para futuras subastas, el reporte de la deuda a Veraz y el cobro de los gastos generados. 📝 Participar implica aceptar plenamente los Términos y Condiciones . Gracias por participar.",
-    "category": "other",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-11-18T00:00:00",
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Vivo"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/58294/medium_7d32a51c-9756-45dc-95fc-01e96e7f95be.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/56735/medium_4dfe3e7b-461c-474b-a5f1-fcdff840f412.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58005/medium_c6bc5d24-97a5-49a6-aa06-58cda2cf8dd7.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58189/medium_3ce2fd0e-5fe8-46d5-a651-033306434549.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58165/medium_23ca077d-876f-4f8c-8949-e5da43fe7cd0.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58184/medium_b5e367eb-a026-44b0-8e44-7b05571607b2.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58205/medium_42fd9dd1-2a8c-4057-af35-e2a637a50354.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58282/medium_1bcece59-0d4d-4a84-8ba8-141ff563fcb9.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/57923/medium_cdc29acd-0002-4ed3-903b-ebd8d48ed7d6.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/57688/medium_0851fd82-e0f3-4747-8605-beb0ca6545a4.webp"
-    ],
-    "scraped_at": "2026-12-18T09:04:04.600687+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:62398611_pdf_04f30547.pdf",
-        "data/documents/bidbit/bidbit:62398611_pdf_611d09d9.pdf",
-        "data/documents/bidbit/bidbit:62398611_pdf_611d09d9.pdf"
-      ],
-      "premium_info": {
-        "is_premium": true,
-        "premium_type": "bankruptcy",
-        "premium_types": [
-          "bankruptcy"
-        ],
-        "confidence": 0.3,
-        "why_premium": "Detected: bankruptcy"
-      },
-      "is_opportunity": true,
-      "opportunity_reason": "bankruptcy"
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:59118",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59118",
-    "title": "VOLKSWAGEN SAVEIRO TRENDLIN...",
-    "description": "Unidad que a simple vista presenta una aparente adecuada conservación general en su estructura y conjunto mecánico. La carrocería exhibe detalles estéticos menores compatibles con el uso regular, tales como raspones y abolladuras puntuales. Habitáculo y equipamiento auxiliar en aparente orden visual.",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Google Maps Estado"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_a3f6644d-d2d0-46af-9bdb-e5f1ff98960d.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_1556b320-5d57-4a13-9296-2b69746d4427.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_2d30d7a5-df61-4002-9100-9f234e31e5f6.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_24bba26c-e05a-4c05-b8d2-04bb8d057823.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_32c3518a-7913-4d8c-a50d-68e2e18b0106.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_01013478-ed89-4ec1-8a39-7b5b42ebf9eb.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_cb94accd-1e14-462b-9cd3-263db469ec09.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_5471d895-b7b0-42bb-b85f-c65e7c7ef27e.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_ee3e30bf-b911-4925-9131-b05e381d5bc3.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59118/large_d3397cfb-b907-4585-8cfe-5d4df442e073.webp"
-    ],
-    "scraped_at": "2026-12-18T09:04:12.818844+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:59118_pdf_fa98cda9.pdf",
-        "data/documents/bidbit/bidbit:59118_pdf_55be2500.pdf",
-        "data/documents/bidbit/bidbit:59118_pdf_0740dd33.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:58882",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/58882",
-    "title": "FIAT CRONOS DRIVE 1.3 GSE B...",
-    "description": "Unidad que a simple vista presenta un estado general regular con afectación en su lateral izquierdo. La carrocería exhibe daño por impacto con deformación sobre puertas y zócalo izquierdo, junto a detalles y rayones superficiales de uso en diversos paneles. El habitáculo interior se aprecia en aparente adecuada conservación visual general.",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Google Maps Estado"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_0edc956a-4de2-4f44-ab8e-0a6da09950a8.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_7dc7c66e-df20-411d-ac38-97e427ac0c48.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_1696142c-b691-482c-9b9b-dc5271fcf278.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_56da76e0-7a9d-4b50-9455-affe8f3ba78f.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_89b90f53-4457-407e-ba7a-961f2ca3afbe.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_cb66224e-52ae-4753-97f9-8e924afa0b7a.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_037dd60a-3683-4e8a-9f22-ac7978992dd5.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_3869626e-6556-41a9-9c7b-df6ca0807b98.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_546d14a8-c51b-4cfa-8ec7-f4e2a71f1997.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58882/large_4f6b691f-563d-4e84-a3eb-91ca2b21e962.webp"
-    ],
-    "scraped_at": "2026-12-18T09:04:21.015920+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:58882_pdf_fa98cda9.pdf",
-        "data/documents/bidbit/bidbit:58882_pdf_55be2500.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:58326",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/58326",
-    "title": "CORVEN TRIAX 250 2024 A222GAO",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/58326/medium_823f00e7-cb8a-4d96-ae6e-c598d2c52447.webp"
-    ],
-    "scraped_at": "2026-12-18T09:01:56.249315+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:59211",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59211",
-    "title": "FIAT CRONOS DRIVE 1.3 GSE B...",
-    "description": "Unidad que a simple vista presenta un estado general regular con signos evidentes de uso intenso y reparaciones previas. La carrocería exterior exhibe daños en sector frontal y detalles de pintura en diversos paneles. El habitáculo y baúl evidencian desgaste, suciedad acumulada y presencia de humedad en piso de carga.",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Google Maps Estado"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_2e53a34c-c10d-4b4b-bf94-e3ef4e00bbdc.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_62aeba7d-22b3-49e5-9f39-065681e7f6bc.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_ef48ce32-40d2-4511-8723-34bf50bb8e4d.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_be274386-c4f8-4924-ae2e-89ae79482f4c.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_1b26183d-27f3-46fd-9036-566ee4d7cbfb.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_95fca7b8-7817-4d75-a689-973a742ced47.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_a658dedf-5a5c-4f1c-9559-263d81a4c5b9.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_0d202170-17ec-4820-9d3e-d873962b6109.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_6c74b529-66de-4dd8-a640-ef8146215f93.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59211/large_9a0fd0d6-c374-49f6-b52d-875527c3792e.webp"
-    ],
-    "scraped_at": "2026-12-18T09:04:31.641428+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:59211_pdf_7104a8bf.pdf",
-        "data/documents/bidbit/bidbit:59211_pdf_a8eabc92.pdf",
-        "data/documents/bidbit/bidbit:59211_pdf_f96dac2b.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:57888",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/57888",
-    "title": "VOLKSWAGEN AMAROK 2.0L TDI ...",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/57888/medium_42f8a659-77e9-4674-a31b-1b86023bd4da.webp"
-    ],
-    "scraped_at": "2026-12-18T09:01:56.249647+00:00",
-    "extra": {
       "market_data": {
         "source": "market_reference",
-        "keyword_match": "amarok",
-        "min_usd": 18000,
-        "max_usd": 55000,
-        "typical_usd": 32000,
+        "keyword_match": "gol",
+        "min_usd": 4000,
+        "max_usd": 15000,
+        "typical_usd": 8000,
         "category": "vehicles"
       }
     },
@@ -832,11 +615,11 @@
     "lot_count": 0
   },
   {
-    "id": "bidbit:59029",
+    "id": "bidbit:59386",
     "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59029",
-    "title": "HYUNDAI CRETA 1.5 2025 AH68...",
-    "description": "Unidad que a simple vista presenta un aparente buen estado general de conservación estética y estructural. La carrocería exhibe detalles menores de pintura y chapa compatibles con su uso habitual. El habitáculo interior se aprecia visualmente completo y en adecuada condición aparente.",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59386",
+    "title": "TOYOTA HILUX 4X4 C/S DX PAC...",
+    "description": "Unidad tipo pick-up que a simple vista presenta un estado general con evidente desgaste por uso operativo y severos detalles de carrocería. La línea exterior exhibe deformaciones por impacto en laterales, sector trasero y corrosión focalizada. El habitáculo refleja signos de uso intensivo y suciedad, apreciándose los componentes mecánicos visualmente completos en el vano motor.",
     "category": "vehicles",
     "base_price": 0.0,
     "currency": "ARS",
@@ -848,34 +631,42 @@
       "city": "Google Maps Estado"
     },
     "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_0954eafb-d3a1-47a3-97b6-968a7e4865ca.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_ce7f6beb-8e3b-43de-97ca-01d0bffc15fb.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_7cd39406-692f-46cd-ab64-677ae0a82848.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_d0c25046-557f-466e-aa2d-1528a2b7262e.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_9b97a0ed-e812-458d-9311-9324cd92f528.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_17a53701-3e08-4cdb-b232-50eb5feca717.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_d78f3f1c-6f82-4cff-949a-9005541cd20c.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_c7d8cd84-e1f1-4819-9125-d2e8aba74de0.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_038bd4e5-04bc-424c-8328-78ae2c1ee186.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59029/large_3a4ed6e0-a48d-448b-9d1a-02c1a2eab5ff.webp"
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_70db520e-7a9c-49eb-8c4c-5253df1d4797.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_a510ecec-af34-44c0-b7fd-38aba72ea07e.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_4863f536-c62e-4535-808e-b27b41a2c85a.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_1557783b-ba59-4cac-8d62-01502719574b.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_ca85e292-22c0-46f9-a939-ed138593dc8c.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_ccb56c2b-74f9-4744-997e-95b1e005f9fa.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_c6094aa5-6399-4ea3-beb3-304baac10952.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_ba71db9f-ee8f-4b6c-a671-36d7b5feef5d.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_32ca59ca-7bec-4e17-a9f7-5ed92db10dc7.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59386/large_b78e534a-0a9e-493e-8751-538a1366a814.webp"
     ],
-    "scraped_at": "2026-12-18T09:04:42.278721+00:00",
+    "scraped_at": "2026-12-19T08:52:23.055953+00:00",
     "extra": {
       "documents": [
-        "data/documents/bidbit/bidbit:59029_pdf_fa98cda9.pdf",
-        "data/documents/bidbit/bidbit:59029_pdf_55be2500.pdf",
-        "data/documents/bidbit/bidbit:59029_pdf_ac9c4cee.pdf"
-      ]
+        "data/documents/bidbit/bidbit:59386_pdf_0ff9aa90.pdf",
+        "data/documents/bidbit/bidbit:59386_pdf_54412d2a.pdf",
+        "data/documents/bidbit/bidbit:59386_pdf_1aebb44c.pdf"
+      ],
+      "market_data": {
+        "source": "market_reference",
+        "keyword_match": "hilux",
+        "min_usd": 15000,
+        "max_usd": 55000,
+        "typical_usd": 30000,
+        "category": "vehicles"
+      }
     },
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "bidbit:58880",
+    "id": "bidbit:59379",
     "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/58880",
-    "title": "RENAULT KANGOO II EXPRESS C...",
-    "description": "Unidad tipo furgón que a simple vista exhibe una línea general conservada, mostrando un aparente estado operativo acorde a su uso y kilometraje. Se aprecian detalles estéticos y roces sobre la carrocería, así como suciedad superficial habitual en habitáculo y sector de carga. La presentación visual global luce acorde a las exigencias de un utilitario de trabajo.",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59379",
+    "title": "TOYOTA HILUX 4X4 C/D DX PAC...",
+    "description": "Unidad que a simple vista presenta un estado general regular con signos evidentes de uso laboral intenso. La carrocería exterior exhibe detalles estéticos, abolladuras menores, roces y faltantes de accesorios visibles en el relevamiento. El habitáculo muestra desgaste generalizado y suciedad superficial compatible con su actividad previa.",
     "category": "vehicles",
     "base_price": 0.0,
     "currency": "ARS",
@@ -887,24 +678,79 @@
       "city": "Google Maps Estado"
     },
     "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_b43ba698-85b5-4d1b-9b6d-91a02814ab4c.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_f5084c49-0182-456c-ab96-61da712870f4.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_a80038b3-bc4d-458c-898d-e836f797fd6f.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_386b1d5a-cb59-4744-a543-31b357bba60a.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_d7a7ccef-417c-41f9-ab63-aef44cd7d515.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_2250c2a7-2c86-459a-8ce3-59ebbd9a66f4.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_4e965643-6cf5-4b96-a5b5-be3d03d95c9d.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_a84e960c-5367-4882-8def-0b7a56635ee5.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_b90d8dc7-5284-41fc-95ca-4f07063f6b7e.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58880/large_fb458bd9-ff44-402d-8666-0520521526a7.webp"
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_85760ef7-128a-4e13-a1ae-c48673ddc5aa.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_7f945b0e-5eb0-4b4d-a0fd-e79c1550e8e9.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_307ccfff-2f55-4ca6-8d88-75764669edc5.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_e23126fb-4fc0-443e-bc0b-97471d86385d.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_5dc6db5d-b592-41ca-b414-48de8f60bc51.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_43d97275-5ebd-4365-9fb1-d1195225bd16.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_08326570-ea90-489f-8bcc-129699e9b718.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_8788933d-880f-4a0a-b7f5-72a5746cd796.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_304fcf7e-f521-425b-bbc6-6a41f52f182f.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59379/large_8db11c27-5e43-40bf-b5c3-d8cff6e36502.webp"
     ],
-    "scraped_at": "2026-12-18T09:04:50.520350+00:00",
+    "scraped_at": "2026-12-19T08:52:31.083123+00:00",
     "extra": {
       "documents": [
-        "data/documents/bidbit/bidbit:58880_pdf_fa98cda9.pdf",
-        "data/documents/bidbit/bidbit:58880_pdf_55be2500.pdf",
-        "data/documents/bidbit/bidbit:58880_pdf_c759d1d9.pdf"
-      ]
+        "data/documents/bidbit/bidbit:59379_pdf_0ff9aa90.pdf",
+        "data/documents/bidbit/bidbit:59379_pdf_54412d2a.pdf",
+        "data/documents/bidbit/bidbit:59379_pdf_1aebb44c.pdf"
+      ],
+      "market_data": {
+        "source": "market_reference",
+        "keyword_match": "hilux",
+        "min_usd": 15000,
+        "max_usd": 55000,
+        "typical_usd": 30000,
+        "category": "vehicles"
+      }
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "bidbit:59391",
+    "source": "bidbit",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59391",
+    "title": "TOYOTA HILUX 4X4 C/D DX PAC...",
+    "description": "Unidad que a simple vista presenta un estado general regular con signos evidentes de uso intenso y kilometraje avanzado. La carrocería exhibe detalles estéticos de pintura, desprendimientos y marcas por adhesivos, conservando su línea general. El habitáculo interior denota desgaste visible en tapizados y volante, requiriendo reacondicionamiento.",
+    "category": "vehicles",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": null,
+    "location": {
+      "province": "Buenos Aires",
+      "city": "Google Maps Estado"
+    },
+    "images": [
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_266d3715-8a32-4e01-b59a-391e29cf7e01.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_5c4e8e4a-10dd-45ee-aeb8-9e2d342e9ec2.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_459f98be-9993-44ee-901e-088b68351749.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_d500f681-d58c-4c34-9915-a066aa8aa8ca.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_0cb65887-4ebf-4aaa-9760-09160ebe21fc.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_20947516-3760-4511-bd5b-bdee6bb005a7.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_2a1c4a7e-b136-4010-bb78-fd5a99db21b3.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_7d471f0d-d875-452e-a314-b7bfc1923893.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_e135f829-3254-4efb-93ca-6d9cdeeb0778.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59391/large_c8a8a3c2-98c6-40f8-8362-555176ddb8e1.webp"
+    ],
+    "scraped_at": "2026-12-19T08:52:39.111801+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/bidbit/bidbit:59391_pdf_0ff9aa90.pdf",
+        "data/documents/bidbit/bidbit:59391_pdf_54412d2a.pdf",
+        "data/documents/bidbit/bidbit:59391_pdf_1aebb44c.pdf"
+      ],
+      "market_data": {
+        "source": "market_reference",
+        "keyword_match": "hilux",
+        "min_usd": 15000,
+        "max_usd": 55000,
+        "typical_usd": 30000,
+        "category": "vehicles"
+      }
     },
     "lots": [],
     "lot_count": 0
@@ -937,7 +783,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/59242/large_a9cf0785-7146-4793-87fd-31e09712df1a.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/59242/large_aabac5da-0044-4dc5-bb82-2da577d9e806.webp"
     ],
-    "scraped_at": "2026-12-18T09:04:58.727337+00:00",
+    "scraped_at": "2026-12-19T08:52:47.321862+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:59242_pdf_8ffd6c48.pdf",
@@ -976,7 +822,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/58298/large_5d36522c-b6e1-4c4b-a66d-719f8d17823b.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/58298/large_d8395864-815e-41df-b89f-7ac5013701b6.webp"
     ],
-    "scraped_at": "2026-12-18T09:05:06.928214+00:00",
+    "scraped_at": "2026-12-19T08:52:55.599094+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:58298_pdf_4a7533e6.pdf",
@@ -1015,7 +861,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/58299/large_60d2485e-744d-425a-b531-41e41581b51d.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/58299/large_e1c7b550-2aba-4256-85d6-e1c08d9e96fa.webp"
     ],
-    "scraped_at": "2026-12-18T09:05:15.178890+00:00",
+    "scraped_at": "2026-12-19T08:53:03.884955+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:58299_pdf_4a7533e6.pdf",
@@ -1030,84 +876,6 @@
         "typical_usd": 35000,
         "category": "machinery"
       }
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:59230",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59230",
-    "title": "SAME FRUTTETO³ 80.4 Natural...",
-    "description": "Juan Domingo Perón e Hipólito Yrigoyen S/N, B1925 Ensenada, Provincia de Buenos Aires, Argentina Abrir en Google Maps",
-    "category": "other",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Cuotas"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_6514495d-6849-41f7-9950-b2c2a9b7ed1c.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_ca8d1703-5c2c-4f5c-ae01-264535f5a936.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_4aaa5c38-9fe9-477b-befb-a4c8c24acedb.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_b26b5291-b515-4782-a115-6a504b5097b6.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_2181af79-7370-44eb-8715-ddf23a94b6d5.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_ec5ca343-3ab5-4118-9786-61e48ba59018.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_60ba2125-2566-4832-85e1-6d357ac7bdaa.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_4a9b81c2-f378-40e0-8115-34a4525710f5.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_64713f4d-b050-425c-a1e3-bb22cfa50652.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59230/large_bf484e72-9c28-4827-8862-dbf5732f6f6d.webp"
-    ],
-    "scraped_at": "2026-12-18T09:05:23.217254+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:59230_pdf_c12e3d8a.pdf",
-        "data/documents/bidbit/bidbit:59230_pdf_c114d7d6.pdf",
-        "data/documents/bidbit/bidbit:59230_pdf_1aebb44c.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:59236",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59236",
-    "title": "SAME TIGER 80.4 E+ 4WD Stan...",
-    "description": "Juan Domingo Perón e Hipólito Yrigoyen S/N, B1925 Ensenada, Provincia de Buenos Aires, Argentina Abrir en Google Maps",
-    "category": "other",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Cuotas"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_2004c8e4-52d8-4b15-bc99-c8095e49f4c6.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_7064e29a-7d45-4c86-8ea7-322f7b3a7d8b.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_f4a4219f-d43d-45ee-9b8b-821208ba8d99.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_23964d79-c48d-4d41-8879-a7936c4937e6.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_4bb37318-be5a-44f9-a20b-2e8452aefab8.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_f7964811-5713-412d-aa3d-ddf5d6c6c410.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_89fe28de-79ac-4f75-8cf4-4ba1f3574e1b.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_55f45d5d-7638-4614-bb6b-82b53055d73a.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_d51b77a4-be86-4641-9e2b-4a60fb80edf7.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59236/large_fe52e5d1-39e6-487d-b936-519b52604f2b.webp"
-    ],
-    "scraped_at": "2026-12-18T09:05:31.250017+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:59236_pdf_c12e3d8a.pdf",
-        "data/documents/bidbit/bidbit:59236_pdf_c114d7d6.pdf",
-        "data/documents/bidbit/bidbit:59236_pdf_1aebb44c.pdf"
-      ]
     },
     "lots": [],
     "lot_count": 0
@@ -1140,7 +908,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/59318/large_8ff0e899-e20e-437b-9b47-bcf21e806858.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/59318/large_ea2700ee-8b65-4878-bd01-d6131b14aece.webp"
     ],
-    "scraped_at": "2026-12-18T09:05:39.286772+00:00",
+    "scraped_at": "2026-12-19T08:53:11.907972+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:59318_pdf_3969218e.pdf",
@@ -1155,45 +923,6 @@
         "typical_usd": 35000,
         "category": "machinery"
       }
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:59237",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59237",
-    "title": "SAME EXPLORER 105 4WD Stand...",
-    "description": "Juan Domingo Perón e Hipólito Yrigoyen S/N, B1925 Ensenada, Provincia de Buenos Aires, Argentina Abrir en Google Maps",
-    "category": "other",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Cuotas"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_f5b7e5a9-ec15-4e88-88ce-c10e3c847ded.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_3322d191-93f7-4a27-8b76-993c3e4233d2.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_d7cc55ee-fa13-4d0a-a6d1-24e4379d26e7.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_db0116e8-cd6f-4bab-949f-50f2aaab0404.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_ebedd678-f6a0-44e0-be30-b9ba493c50bc.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_3774b060-07cd-41d8-9a68-753884f62d80.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_813aa773-eaf4-47fe-8159-0169bd0d72a2.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_a6ced8c7-0c7e-439a-8f1f-16c199d0f990.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_47ba5aa2-d5fb-41b7-a83e-a4166935298d.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59237/large_c4f66dcc-1a5e-4419-a6b8-bab11215f5dc.webp"
-    ],
-    "scraped_at": "2026-12-18T09:05:47.321260+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:59237_pdf_c12e3d8a.pdf",
-        "data/documents/bidbit/bidbit:59237_pdf_c114d7d6.pdf",
-        "data/documents/bidbit/bidbit:59237_pdf_1aebb44c.pdf"
-      ]
     },
     "lots": [],
     "lot_count": 0
@@ -1226,7 +955,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/59308/large_800aa787-1488-4621-871e-97fac9891388.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/59308/large_b476c3c8-ea84-4aa8-a229-c37f361bc071.webp"
     ],
-    "scraped_at": "2026-12-18T09:05:55.356760+00:00",
+    "scraped_at": "2026-12-19T08:53:19.930793+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:59308_pdf_3969218e.pdf",
@@ -1238,50 +967,11 @@
     "lot_count": 0
   },
   {
-    "id": "bidbit:59399",
+    "id": "bidbit:59406",
     "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59399",
-    "title": "Bujias p/ Mayor",
-    "description": "",
-    "category": "other",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Google Maps Algunos"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_49c8b6ef-270a-449d-9224-5e1bd56df060.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_db23417e-33bb-4fc5-8510-38b896515c79.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_c9e432d1-f43c-4a3c-a1f0-f3e3627980b6.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_7b0cc5db-bf3c-471f-a4a5-780902d8ce6d.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_7dde15cb-2a2f-492e-8a78-ca0a8cde9784.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_1e465601-b5cc-4473-a82d-31fdd249cf46.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_8607b72e-e67a-40a4-bd39-99c4e601f6fe.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_7d0bacfc-6cda-44b8-a327-8a17ec916ba5.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_2f117028-4ab1-445d-b01c-12d9461a8aae.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59399/large_b7434207-ec10-4710-a900-cdfb22fffe0a.webp"
-    ],
-    "scraped_at": "2026-12-18T09:06:03.556936+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:59399_pdf_fef037c5.pdf",
-        "data/documents/bidbit/bidbit:59399_pdf_08532456.pdf",
-        "data/documents/bidbit/bidbit:59399_pdf_1eb3fe32.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:58987",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/58987",
-    "title": "Autopartes Etios/Yaris",
-    "description": "",
+    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59406",
+    "title": "VALTRA Bt 190 4x4 2013 CDB64",
+    "description": "Unidad que a simple vista presenta un aparente buen estado general y de conservación funcional. Su carrocería, cabina vidriada y tren de rodaje exterior exhiben una adecuada línea visual. Se aprecian desgastes, detalles estéticos y signos de uso acordes a la actividad operativa.",
     "category": "vehicles",
     "base_price": 0.0,
     "currency": "ARS",
@@ -1290,113 +980,35 @@
     "ends_at": null,
     "location": {
       "province": "Buenos Aires",
-      "city": "Google Maps Algunos"
+      "city": "Google Maps Estado"
     },
     "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_0a622d0e-ff08-42af-93c9-1f98069c4ce9.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_e3efb3e5-051c-4ce3-829c-7b7d43fce8e9.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_88a91330-6bb8-4e81-9f93-cbe78073437d.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_c07e8eec-8004-4efc-b7c8-10ed7bf41aae.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_56a2f2c4-19de-4ef0-a92d-d632d1a9ca4a.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_e711a51f-9603-422b-af8a-776b04ef02b9.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_0e459913-db3f-4635-b602-f2d2e80b571e.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_cd2fb631-4b34-42f7-91f4-c50d304f7441.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_d0b01a4e-2373-4188-b83f-0499da49fcf8.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/58987/large_6b439dda-f7f9-4057-ba0e-8ce9f79aa46a.webp"
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_5796f1f6-786a-440a-85cc-5f2d10221e3c.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_67f9bf3b-175c-4e55-8ac7-064e13bc7ca8.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_8a315e88-99de-447b-a23b-201712efb759.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_6262a94a-7364-498c-8c60-2a75a6062bf6.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_351bf907-e0fa-441a-a282-cf1943567dba.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_402223c1-15c7-4e2a-aa9d-6991eb26f57b.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_cd886847-16b2-4190-ae61-c9ba1ea97a38.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_cba63c86-75a2-4837-834f-e38b17b453b0.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_329b5e8e-6c09-46de-9882-b4d912b04cc8.webp",
+      "https://storage.googleapis.com/bidbit-documents/lots/59406/large_6efa5dd6-687d-4130-a717-a96fe089bc46.webp"
     ],
-    "scraped_at": "2026-12-18T09:06:11.754103+00:00",
+    "scraped_at": "2026-12-19T08:53:27.955864+00:00",
     "extra": {
       "documents": [
-        "data/documents/bidbit/bidbit:58987_pdf_c1645163.pdf",
-        "data/documents/bidbit/bidbit:58987_pdf_785d0e60.pdf",
-        "data/documents/bidbit/bidbit:58987_pdf_f32f0ff0.pdf"
+        "data/documents/bidbit/bidbit:59406_pdf_3969218e.pdf",
+        "data/documents/bidbit/bidbit:59406_pdf_2c5328a5.pdf",
+        "data/documents/bidbit/bidbit:59406_pdf_1aebb44c.pdf"
       ],
       "market_data": {
         "source": "market_reference",
-        "keyword_match": "etios",
-        "min_usd": 6000,
-        "max_usd": 18000,
-        "typical_usd": 11000,
-        "category": "vehicles"
+        "keyword_match": "valtra",
+        "min_usd": 40000,
+        "max_usd": 155000,
+        "typical_usd": 80000,
+        "category": "machinery"
       }
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:59402",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59402",
-    "title": "Bobinas de encendido p/ Mayor",
-    "description": "",
-    "category": "other",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Google Maps Algunos"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_99b34d0b-8308-4432-896f-226d44933db9.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_95ff2e77-d0d9-4f43-993f-62950b9bc2df.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_46fda7cb-94b8-402b-bb55-321acfcdc6c1.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_f2b2087c-5c54-452b-b218-518cbfcff332.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_fbd012e8-4302-45ba-a5f6-dc4713dc62f8.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_368d3095-ff76-4e77-8398-16f39da00a18.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_5359af76-0d59-42f9-93f4-72f09b35973f.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_bed088e8-9d0a-47f3-b61b-0c464160184c.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_7bb6275f-9879-4867-86c1-6277d2acb1a9.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59402/large_d85e288a-f686-41e6-93dd-da19620f121c.webp"
-    ],
-    "scraped_at": "2026-12-18T09:06:19.950254+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:59402_pdf_fef037c5.pdf",
-        "data/documents/bidbit/bidbit:59402_pdf_08532456.pdf",
-        "data/documents/bidbit/bidbit:59402_pdf_1eb3fe32.pdf"
-      ]
-    },
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "bidbit:59363",
-    "source": "bidbit",
-    "source_url": "https://www.bidbit.ar/profile/bidbit/lots/view/59363",
-    "title": "Autopartes Kangoo",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "Buenos Aires",
-      "city": "Google Maps Algunos"
-    },
-    "images": [
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_81fb39d7-c74b-44f3-aab4-28595da98ba4.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_57dbbc23-0325-40ec-88a5-7355baea7aff.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_952876c0-68a9-49e3-836e-57e788e23910.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_b28b2b42-f7d1-4807-99e0-1bc158d2a0ae.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_6cafc224-875b-4577-b506-d4ab2855fcdb.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_edceb94b-1f58-4ee5-9634-9d79e91c5b20.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_c7cbb03a-d450-4c23-8a02-9199399a1667.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_8f77f8cd-6272-48e5-9c12-2ba89c4cebdf.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_99c6f0e4-cf37-4885-b91d-1cf86233e93d.webp",
-      "https://storage.googleapis.com/bidbit-documents/lots/59363/large_9c9a8a4d-bfec-4975-be2c-478e2f02aaeb.webp"
-    ],
-    "scraped_at": "2026-12-18T09:06:28.154533+00:00",
-    "extra": {
-      "documents": [
-        "data/documents/bidbit/bidbit:59363_pdf_d7c4e4d9.pdf",
-        "data/documents/bidbit/bidbit:59363_pdf_6264fe0c.pdf",
-        "data/documents/bidbit/bidbit:59363_pdf_6c5241ac.pdf"
-      ]
     },
     "lots": [],
     "lot_count": 0
@@ -1429,7 +1041,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/58179/sq_small_a6bdfa63-3719-4ee4-afab-00e3b0487c49.webp",
       "https://storage.googleapis.com/bidbit_pages/home/cace.svg"
     ],
-    "scraped_at": "2026-12-18T09:06:36.188311+00:00",
+    "scraped_at": "2026-12-19T08:53:36.098457+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:58177_pdf_0e842703.pdf",
@@ -1468,7 +1080,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/58179/sq_small_9ec5275e-6a3d-40d2-b885-6e2eb7880cd2.webp",
       "https://storage.googleapis.com/bidbit-documents/lots/58179/sq_small_8507cfa4-b661-4023-8541-a5ac33c9886a.webp"
     ],
-    "scraped_at": "2026-12-18T09:06:44.220409+00:00",
+    "scraped_at": "2026-12-19T08:53:44.120437+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:58179_pdf_0e842703.pdf",
@@ -1507,7 +1119,7 @@
       "https://storage.googleapis.com/bidbit-documents/lots/58415/sq_small_5fc4a27c-0a9d-4bba-87c7-9359910a9aa5.webp",
       "https://storage.googleapis.com/bidbit-documents/categorized/auctioneers/5ebacbd4-5104-43ae-9f87-da2a3355e006/sq_small_f09645d3-c7e7-4191-aec1-6b7d9d00f0a2.webp?b=UNHL6W$}56SiRfbI%MjY_MocwvoLNFWXn+af"
     ],
-    "scraped_at": "2026-12-18T09:06:52.256185+00:00",
+    "scraped_at": "2026-12-19T08:53:52.143793+00:00",
     "extra": {
       "documents": [
         "data/documents/bidbit/bidbit:58415_pdf_397fbff0.pdf",
@@ -1519,7 +1131,7 @@
     "lot_count": 0
   },
   {
-    "id": "bidbit:17044650",
+    "id": "bidbit:67295047",
     "source": "bidbit",
     "source_url": "https://maps.app.goo.gl/LgvQdJLBn33eHnNd6",
     "title": "Avellaneda",
@@ -1537,13 +1149,13 @@
     "images": [
       "https://storage.googleapis.com/bidbit_pages/deposits/picture_avellaneda.jpg"
     ],
-    "scraped_at": "2026-12-18T09:06:54.594946+00:00",
+    "scraped_at": "2026-12-19T08:53:55.077498+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "bidbit:28602413",
+    "id": "bidbit:27228988",
     "source": "bidbit",
     "source_url": "https://maps.app.goo.gl/Cs9Z592dpQNUaxgj9",
     "title": "Córdoba",
@@ -1561,13 +1173,13 @@
     "images": [
       "https://storage.googleapis.com/bidbit_pages/deposits/picture_cordoba.jpg"
     ],
-    "scraped_at": "2026-12-18T09:06:56.778520+00:00",
+    "scraped_at": "2026-12-19T08:53:57.278895+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "bidbit:71719352",
+    "id": "bidbit:65385401",
     "source": "bidbit",
     "source_url": "https://maps.app.goo.gl/ABLcr2zynGdYiceA7",
     "title": "Río Negro",
@@ -1585,7 +1197,7 @@
     "images": [
       "https://storage.googleapis.com/bidbit_pages/deposits/picture_rn.png"
     ],
-    "scraped_at": "2026-12-18T09:06:58.930189+00:00",
+    "scraped_at": "2026-12-19T08:53:59.448807+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0

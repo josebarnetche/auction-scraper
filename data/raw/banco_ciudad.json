@@ -1,75 +1,12 @@
 [
   {
-    "id": "banco_ciudad:4030",
+    "id": "banco_ciudad:4023",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4030",
-    "title": "MOTOS",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 250000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2027-01-11T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145365/1"
-    ],
-    "scraped_at": "2026-12-18T09:02:22.654442+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:4030:250",
-        "lot_number": 250,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA MOTOMEL, MODELO SL 125, N... Dep. en garantía:",
-        "description": "",
-        "base_price": 50000.0,
-        "currency": "ARS",
-        "base_price_usd": 29.5,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4030/250"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4030:300",
-        "lot_number": 300,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA MOTOMEL, MODELO SL 125, ... Dep. en garantía:",
-        "description": "",
-        "base_price": 60000.0,
-        "currency": "ARS",
-        "base_price_usd": 35.4,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4030/300"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 2
-  },
-  {
-    "id": "banco_ciudad:4020",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4020",
-    "title": "TROLE 223/33/35, PISO 2° DTO. E, UF. 28 - NUEVA POMPEYA - C.A.B.A.",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4023",
+    "title": "OLAYA 1282 - VILLA CRESPO - C.A.B.A.",
     "description": "",
     "category": "real_estate",
-    "base_price": 36615.29,
+    "base_price": 194300.0,
     "currency": "USD",
     "status": "published",
     "starts_at": null,
@@ -79,21 +16,21 @@
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145303/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145306/1"
     ],
-    "scraped_at": "2026-12-18T09:03:02.685250+00:00",
+    "scraped_at": "2026-12-19T08:50:42.155847+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "banco_ciudad:4022",
+    "id": "banco_ciudad:4019",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4022",
-    "title": "MISIONES 90/94/98, PISO 12° DTO. A, UF. 52 - BALVANERA - C.A.B.A.",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4019",
+    "title": "CANGAYE 1016 - VERSALLES - C.A.B.A.",
     "description": "",
     "category": "real_estate",
-    "base_price": 37520.0,
+    "base_price": 108608.26,
     "currency": "USD",
     "status": "published",
     "starts_at": null,
@@ -103,115 +40,9 @@
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145305/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145302/1"
     ],
-    "scraped_at": "2026-12-18T09:03:11.810374+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4027",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4027",
-    "title": "AUTOMOVILES",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 15000000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-18T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145330/1"
-    ],
-    "scraped_at": "2026-12-18T09:03:21.118777+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:4027:0",
-        "lot_number": 0,
-        "title": "000,00 UNA CAMIONETA USADA SIN FUNCIONAR, MARCA RENAULT, MODELO MASTER 2.3DCI... Dep. en garantía:",
-        "description": "",
-        "base_price": 3000000.0,
-        "currency": "ARS",
-        "base_price_usd": 1769.91,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4027/0"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4027:250",
-        "lot_number": 250,
-        "title": "000,00 UNA CAMIONETA USADA SIN FUNCIONAR, MARCA RENAULT, MODELO NUEVO MASTER... Dep. en garantía:",
-        "description": "",
-        "base_price": 2850000.0,
-        "currency": "ARS",
-        "base_price_usd": 1681.42,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4027/250"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4027:500",
-        "lot_number": 500,
-        "title": "000,00 UNA CAMIONETA USADA SIN FUNCIONAR, MARCA CITROEN, MODELO JUMPER 435 L... Dep. en garantía:",
-        "description": "",
-        "base_price": 3900000.0,
-        "currency": "ARS",
-        "base_price_usd": 2300.88,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4027/500"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 3
-  },
-  {
-    "id": "banco_ciudad:4016",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4016",
-    "title": "ENTRE RIOS 1824/28 - CONSTITUCION - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 391630.35,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145298/1"
-    ],
-    "scraped_at": "2026-12-18T09:03:28.869768+00:00",
+    "scraped_at": "2026-12-19T08:50:50.803519+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -235,288 +66,19 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145299/1"
     ],
-    "scraped_at": "2026-12-18T09:03:35.620520+00:00",
+    "scraped_at": "2026-12-19T08:50:59.330068+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "banco_ciudad:4039",
+    "id": "banco_ciudad:4016",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4039",
-    "title": "Tomas Manuel de Anchorena 924/30/32/34 Piso 12° \"C\" UF 32, Recoleta, C.A.B.A",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4016",
+    "title": "ENTRE RIOS 1824/28 - CONSTITUCION - C.A.B.A.",
     "description": "",
     "category": "real_estate",
-    "base_price": 97150.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2027-01-08T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145556/1"
-    ],
-    "scraped_at": "2026-12-18T09:03:43.062165+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4038",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4038",
-    "title": "MAQUINAS HERRAMIENTAS - MUEBLES – MATERIALES DE SEÑALIZACION",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 12375000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-30T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145532/1"
-    ],
-    "scraped_at": "2026-12-18T09:03:50.337518+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:4038:125",
-        "lot_number": 125,
-        "title": "000,00 UN LOTE INTEGRADO POR:TRES HOYADORAS A EXPLOSION , MARCA STIHL MODELO ... Dep. en garantía:",
-        "description": "",
-        "base_price": 225000.0,
-        "currency": "ARS",
-        "base_price_usd": 132.74,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/125"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4038:250",
-        "lot_number": 250,
-        "title": "000,00 UN LOTE INTEGRADO POR: SIETE GENERADORES ELECTRICO PORTATIL, MARCA HON... Dep. en garantía:",
-        "description": "",
-        "base_price": 1050000.0,
-        "currency": "ARS",
-        "base_price_usd": 619.47,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/250"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4038:257",
-        "lot_number": 257,
-        "title": "250,00 DOS SOPLADORAS MARCA STIHL. USADAS CON DETERIOROS GENERALES AVERIAS DE... Dep. en garantía:",
-        "description": "",
-        "base_price": 51450.0,
-        "currency": "ARS",
-        "base_price_usd": 30.35,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/257"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4038:375",
-        "lot_number": 375,
-        "title": "000,00 UN LOTE INTEGRADO POR 55 MOTOGUADAÑAS , MARCA STIHL, MODELO FS280, AC... Dep. en garantía:",
-        "description": "",
-        "base_price": 2475000.0,
-        "currency": "ARS",
-        "base_price_usd": 1460.18,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/375"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4038:386",
-        "lot_number": 386,
-        "title": "250,00 3 SOPLADORAS A EXPLOSIÓN MARCA DAEWO PORTATIL MODELO DABL2600 CON MOTO... Dep. en garantía:",
-        "description": "",
-        "base_price": 77250.0,
-        "currency": "ARS",
-        "base_price_usd": 45.58,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/386"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4038:525",
-        "lot_number": 525,
-        "title": "000,00 UN LOTE INTEGRADO POR 7 PODADORA EN ALTURA MARCA KUSHIRO, ACCIONADA PO... Dep. en garantía:",
-        "description": "",
-        "base_price": 105000.0,
-        "currency": "ARS",
-        "base_price_usd": 61.95,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/525"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4038:700",
-        "lot_number": 700,
-        "title": "000,00 DOS GENERADORES ELECTRICO PORTATIL, MARCA HONDA MODELO EZ6500 CXS MOTO... Dep. en garantía:",
-        "description": "",
-        "base_price": 540000.0,
-        "currency": "ARS",
-        "base_price_usd": 318.58,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/700"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4038:900",
-        "lot_number": 900,
-        "title": "000,00 UN LOTE INTEGRADO POR 12 MOTOSIERRAS A EXPLOSION MARCA STIHL DE DIFERE... Dep. en garantía:",
-        "description": "",
-        "base_price": 180000.0,
-        "currency": "ARS",
-        "base_price_usd": 106.19,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/900"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 8
-  },
-  {
-    "id": "banco_ciudad:4037",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4037",
-    "title": "MOTOCOMPRESORES",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 7500000.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-30T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145516/1"
-    ],
-    "scraped_at": "2026-12-18T09:03:58.617725+00:00",
-    "extra": {},
-    "lots": [
-      {
-        "lot_id": "bc:4037:500",
-        "lot_number": 500,
-        "title": "000,00 UN MOTOCOMPRESOR,MARCA CETEC, MODELO DTR175, SERIE NRO 5814, PRESIÓN ... Dep. en garantía:",
-        "description": "",
-        "base_price": 1500000.0,
-        "currency": "ARS",
-        "base_price_usd": 884.96,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4037/500"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      }
-    ],
-    "lot_count": 1
-  },
-  {
-    "id": "banco_ciudad:4041",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4041",
-    "title": "Moldes 1435/45/53 Piso 2° \"E\" UF. 15 Y UC. XV sótano, Colegiales, C.A.B.A",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 53600.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2027-01-08T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145558/1"
-    ],
-    "scraped_at": "2026-12-18T09:04:06.186572+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4023",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4023",
-    "title": "OLAYA 1282 - VILLA CRESPO - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 194300.0,
+    "base_price": 391630.35,
     "currency": "USD",
     "status": "published",
     "starts_at": null,
@@ -526,9 +88,33 @@
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145306/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145298/1"
     ],
-    "scraped_at": "2026-12-18T09:04:13.814887+00:00",
+    "scraped_at": "2026-12-19T08:51:06.896398+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4020",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4020",
+    "title": "TROLE 223/33/35, PISO 2° DTO. E, UF. 28 - NUEVA POMPEYA - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 36615.29,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145303/1"
+    ],
+    "scraped_at": "2026-12-19T08:51:14.451212+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -552,7 +138,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145441/1"
     ],
-    "scraped_at": "2026-12-18T09:04:22.729530+00:00",
+    "scraped_at": "2026-12-19T08:51:22.771017+00:00",
     "extra": {},
     "lots": [
       {
@@ -562,7 +148,7 @@
         "description": "",
         "base_price": 1000000.0,
         "currency": "ARS",
-        "base_price_usd": 589.97,
+        "base_price_usd": 591.72,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -581,7 +167,7 @@
         "description": "",
         "base_price": 610000.0,
         "currency": "ARS",
-        "base_price_usd": 359.88,
+        "base_price_usd": 360.95,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -600,7 +186,7 @@
         "description": "",
         "base_price": 1040000.0,
         "currency": "ARS",
-        "base_price_usd": 613.57,
+        "base_price_usd": 615.38,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -619,7 +205,7 @@
         "description": "",
         "base_price": 470000.0,
         "currency": "ARS",
-        "base_price_usd": 277.29,
+        "base_price_usd": 278.11,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -638,7 +224,7 @@
         "description": "",
         "base_price": 1080000.0,
         "currency": "ARS",
-        "base_price_usd": 637.17,
+        "base_price_usd": 639.05,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -652,54 +238,6 @@
       }
     ],
     "lot_count": 5
-  },
-  {
-    "id": "banco_ciudad:4036",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4036",
-    "title": "TIEMPO COMPARTIDO EN COMPLEJO BAHIA MANZANO - VILLA LA ANGOSTURA",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2027-01-20T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145515/1"
-    ],
-    "scraped_at": "2026-12-18T09:04:29.595993+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4015",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4015",
-    "title": "DERECHOS FIDUCIARIOS SOBRE LA U.F. 381, BARRIO HORIZONTES AL SUR RUTA 16, KM 1,5, entre AV. NESTOR KIRCHNER Y R.P. 58 GUERNICA, PROVINCIA DE BS. AS.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 166884.0,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-18T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145297/1"
-    ],
-    "scraped_at": "2026-12-18T09:04:37.215750+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
   },
   {
     "id": "banco_ciudad:4002",
@@ -720,79 +258,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/144868/1"
     ],
-    "scraped_at": "2026-12-18T09:04:44.137104+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4035",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4035",
-    "title": "TIEMPO COMPARTIDO EN COMPLEJO BAHIA MANZANO - VILLA LA ANGOSTURA",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2027-01-20T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145514/1"
-    ],
-    "scraped_at": "2026-12-18T09:04:51.098648+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4042",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4042",
-    "title": "Avda. Tte. Donato Álvarez 1996/98 PB UF. 1, Villa Gral. Mitre, C.A.B.A",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 36656.54,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2027-01-08T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145559/1"
-    ],
-    "scraped_at": "2026-12-18T09:04:58.749453+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4034",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4034",
-    "title": "TIEMPO COMPARTIDO COMPLEJO BAHIA MANZANO - VILLA LA ANGOSTURA",
-    "description": "",
-    "category": "vehicles",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2027-01-20T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145513/1"
-    ],
-    "scraped_at": "2026-12-18T09:05:05.582098+00:00",
+    "scraped_at": "2026-12-19T08:51:45.023378+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -816,65 +282,70 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145300/1"
     ],
-    "scraped_at": "2026-12-18T09:05:12.365522+00:00",
+    "scraped_at": "2026-12-19T08:51:54.056995+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "banco_ciudad:4031",
+    "id": "banco_ciudad:4039",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4031",
-    "title": "MOTOS",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4039",
+    "title": "Tomas Manuel de Anchorena 924/30/32/34 Piso 12° \"C\" UF 32, Recoleta, C.A.B.A",
     "description": "",
-    "category": "vehicles",
-    "base_price": 350000.0,
-    "currency": "ARS",
+    "category": "real_estate",
+    "base_price": 97150.0,
+    "currency": "USD",
     "status": "published",
     "starts_at": null,
-    "ends_at": "2027-01-12T00:00:00",
+    "ends_at": "2027-01-08T00:00:00",
     "location": {
       "province": "CABA",
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145403/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145556/1"
     ],
-    "scraped_at": "2026-12-18T09:05:19.878529+00:00",
+    "scraped_at": "2026-12-19T08:52:02.127762+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4030",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4030",
+    "title": "MOTOS",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 250000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-11T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145365/1"
+    ],
+    "scraped_at": "2026-12-19T08:52:10.198521+00:00",
     "extra": {},
     "lots": [
       {
-        "lot_id": "bc:4031:200",
-        "lot_number": 200,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA MOTOMEL, MODELO SL 125, N... Dep. en garantía:",
-        "description": "",
-        "base_price": 40000.0,
-        "currency": "ARS",
-        "base_price_usd": 23.6,
-        "deposit_required": 0.0,
-        "starts_at": null,
-        "ends_at": null,
-        "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/200"
-        ],
-        "ai_specs": null,
-        "ai_market_value_usd": null,
-        "ai_opportunity_score": null,
-        "ai_analyzed_at": null
-      },
-      {
-        "lot_id": "bc:4031:250",
+        "lot_id": "bc:4030:250",
         "lot_number": 250,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA HONDA, MODELO SDH125T 22,... Dep. en garantía:",
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA MOTOMEL, MODELO SL 125, N... Dep. en garantía:",
         "description": "",
         "base_price": 50000.0,
         "currency": "ARS",
-        "base_price_usd": 29.5,
+        "base_price_usd": 29.59,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/250"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4030/250"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -882,18 +353,134 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4031:350",
-        "lot_number": 350,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "lot_id": "bc:4030:300",
+        "lot_number": 300,
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA MOTOMEL, MODELO SL 125, ... Dep. en garantía:",
         "description": "",
-        "base_price": 70000.0,
+        "base_price": 60000.0,
         "currency": "ARS",
-        "base_price_usd": 41.3,
+        "base_price_usd": 35.5,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/350"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4030/300"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
+    ],
+    "lot_count": 2
+  },
+  {
+    "id": "banco_ciudad:4040",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4040",
+    "title": "Peru 1086/88 Piso 1° \"A\" UF 4, San Telmo, C.A.B.A",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 73700.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-08T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145557/1"
+    ],
+    "scraped_at": "2026-12-19T08:52:17.679157+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4041",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4041",
+    "title": "Moldes 1435/45/53 Piso 2° \"E\" UF. 15 Y UC. XV sótano, Colegiales, C.A.B.A",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 53600.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-08T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145558/1"
+    ],
+    "scraped_at": "2026-12-19T08:52:42.542054+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4022",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4022",
+    "title": "MISIONES 90/94/98, PISO 12° DTO. A, UF. 52 - BALVANERA - C.A.B.A.",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 37520.0,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-22T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145305/1"
+    ],
+    "scraped_at": "2026-12-19T08:52:50.662746+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "banco_ciudad:4038",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4038",
+    "title": "MAQUINAS HERRAMIENTAS - MUEBLES – MATERIALES DE SEÑALIZACION",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 12375000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2026-12-30T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145532/1"
+    ],
+    "scraped_at": "2026-12-19T08:52:59.705296+00:00",
+    "extra": {},
+    "lots": [
+      {
+        "lot_id": "bc:4038:125",
+        "lot_number": 125,
+        "title": "000,00 UN LOTE INTEGRADO POR:TRES HOYADORAS A EXPLOSION , MARCA STIHL MODELO ... Dep. en garantía:",
+        "description": "",
+        "base_price": 225000.0,
+        "currency": "ARS",
+        "base_price_usd": 133.14,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/125"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -901,18 +488,18 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4031:400",
-        "lot_number": 400,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "lot_id": "bc:4038:250",
+        "lot_number": 250,
+        "title": "000,00 UN LOTE INTEGRADO POR: SIETE GENERADORES ELECTRICO PORTATIL, MARCA HON... Dep. en garantía:",
         "description": "",
-        "base_price": 80000.0,
+        "base_price": 1050000.0,
         "currency": "ARS",
-        "base_price_usd": 47.2,
+        "base_price_usd": 621.3,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/400"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/250"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -920,18 +507,18 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4031:500",
-        "lot_number": 500,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED A... Dep. en garantía:",
+        "lot_id": "bc:4038:257",
+        "lot_number": 257,
+        "title": "250,00 DOS SOPLADORAS MARCA STIHL. USADAS CON DETERIOROS GENERALES AVERIAS DE... Dep. en garantía:",
         "description": "",
-        "base_price": 100000.0,
+        "base_price": 51450.0,
         "currency": "ARS",
-        "base_price_usd": 59.0,
+        "base_price_usd": 30.44,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/500"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/257"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -939,18 +526,18 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4031:550",
-        "lot_number": 550,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "lot_id": "bc:4038:375",
+        "lot_number": 375,
+        "title": "000,00 UN LOTE INTEGRADO POR 55 MOTOGUADAÑAS , MARCA STIHL, MODELO FS280, AC... Dep. en garantía:",
         "description": "",
-        "base_price": 110000.0,
+        "base_price": 2475000.0,
         "currency": "ARS",
-        "base_price_usd": 64.9,
+        "base_price_usd": 1464.5,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/550"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/375"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -958,18 +545,18 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4031:600",
-        "lot_number": 600,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "lot_id": "bc:4038:386",
+        "lot_number": 386,
+        "title": "250,00 3 SOPLADORAS A EXPLOSIÓN MARCA DAEWO PORTATIL MODELO DABL2600 CON MOTO... Dep. en garantía:",
         "description": "",
-        "base_price": 120000.0,
+        "base_price": 77250.0,
         "currency": "ARS",
-        "base_price_usd": 70.8,
+        "base_price_usd": 45.71,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/600"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/386"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -977,18 +564,56 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4031:650",
-        "lot_number": 650,
-        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "lot_id": "bc:4038:525",
+        "lot_number": 525,
+        "title": "000,00 UN LOTE INTEGRADO POR 7 PODADORA EN ALTURA MARCA KUSHIRO, ACCIONADA PO... Dep. en garantía:",
         "description": "",
-        "base_price": 130000.0,
+        "base_price": 105000.0,
         "currency": "ARS",
-        "base_price_usd": 76.7,
+        "base_price_usd": 62.13,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/650"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/525"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4038:700",
+        "lot_number": 700,
+        "title": "000,00 DOS GENERADORES ELECTRICO PORTATIL, MARCA HONDA MODELO EZ6500 CXS MOTO... Dep. en garantía:",
+        "description": "",
+        "base_price": 540000.0,
+        "currency": "ARS",
+        "base_price_usd": 319.53,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/700"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4038:900",
+        "lot_number": 900,
+        "title": "000,00 UN LOTE INTEGRADO POR 12 MOTOSIERRAS A EXPLOSION MARCA STIHL DE DIFERE... Dep. en garantía:",
+        "description": "",
+        "base_price": 180000.0,
+        "currency": "ARS",
+        "base_price_usd": 106.51,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4038/900"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -1017,46 +642,46 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145304/1"
     ],
-    "scraped_at": "2026-12-18T09:05:27.653698+00:00",
+    "scraped_at": "2026-12-19T08:53:07.103872+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
   },
   {
-    "id": "banco_ciudad:4028",
+    "id": "banco_ciudad:4031",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4028",
-    "title": "AUTOMOVILES",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4031",
+    "title": "MOTOS",
     "description": "",
-    "category": "real_estate",
-    "base_price": 17250000.0,
+    "category": "vehicles",
+    "base_price": 350000.0,
     "currency": "ARS",
     "status": "published",
     "starts_at": null,
-    "ends_at": "2026-12-18T00:00:00",
+    "ends_at": "2027-01-12T00:00:00",
     "location": {
       "province": "CABA",
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145341/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145403/1"
     ],
-    "scraped_at": "2026-12-18T09:05:35.334560+00:00",
+    "scraped_at": "2026-12-19T08:53:15.027848+00:00",
     "extra": {},
     "lots": [
       {
-        "lot_id": "bc:4028:0",
-        "lot_number": 0,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA FORD, MODELO RANGER DC 4X2 ... Dep. en garantía:",
+        "lot_id": "bc:4031:200",
+        "lot_number": 200,
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA MOTOMEL, MODELO SL 125, N... Dep. en garantía:",
         "description": "",
-        "base_price": 2400000.0,
+        "base_price": 40000.0,
         "currency": "ARS",
-        "base_price_usd": 1415.93,
+        "base_price_usd": 23.67,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/0"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/200"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -1064,18 +689,18 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4028:250",
+        "lot_id": "bc:4031:250",
         "lot_number": 250,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA MERCEDES BENZ, MODELO DP SP... Dep. en garantía:",
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA HONDA, MODELO SDH125T 22,... Dep. en garantía:",
         "description": "",
-        "base_price": 3450000.0,
+        "base_price": 50000.0,
         "currency": "ARS",
-        "base_price_usd": 2035.4,
+        "base_price_usd": 29.59,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/250"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/250"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -1083,18 +708,56 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4028:500",
+        "lot_id": "bc:4031:350",
+        "lot_number": 350,
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "description": "",
+        "base_price": 70000.0,
+        "currency": "ARS",
+        "base_price_usd": 41.42,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/350"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4031:400",
+        "lot_number": 400,
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "description": "",
+        "base_price": 80000.0,
+        "currency": "ARS",
+        "base_price_usd": 47.34,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/400"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4031:500",
         "lot_number": 500,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA FORD, MODELO RANGER DC 4X2 ... Dep. en garantía:",
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED A... Dep. en garantía:",
         "description": "",
-        "base_price": 2100000.0,
+        "base_price": 100000.0,
         "currency": "ARS",
-        "base_price_usd": 1238.94,
+        "base_price_usd": 59.17,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/500"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/500"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -1102,18 +765,56 @@
         "ai_analyzed_at": null
       },
       {
-        "lot_id": "bc:4028:750",
-        "lot_number": 750,
-        "title": "000,00 UNA CAMIONETA, USADA, SIN FUNCIONAR, MARCA CHEVROLET, MODELO S10 2.8 T... Dep. en garantía:",
+        "lot_id": "bc:4031:550",
+        "lot_number": 550,
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
         "description": "",
-        "base_price": 2550000.0,
+        "base_price": 110000.0,
         "currency": "ARS",
-        "base_price_usd": 1504.42,
+        "base_price_usd": 65.09,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
         "images": [
-          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4028/750"
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/550"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4031:600",
+        "lot_number": 600,
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "description": "",
+        "base_price": 120000.0,
+        "currency": "ARS",
+        "base_price_usd": 71.01,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/600"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "bc:4031:650",
+        "lot_number": 650,
+        "title": "000,00 UNA MOTOCICLETA, USADA, SIN FUNCIONAR, MARCA YAMAHA, MODELO YBR125ED, ... Dep. en garantía:",
+        "description": "",
+        "base_price": 130000.0,
+        "currency": "ARS",
+        "base_price_usd": 76.92,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4031/650"
         ],
         "ai_specs": null,
         "ai_market_value_usd": null,
@@ -1121,7 +822,31 @@
         "ai_analyzed_at": null
       }
     ],
-    "lot_count": 4
+    "lot_count": 8
+  },
+  {
+    "id": "banco_ciudad:4042",
+    "source": "banco_ciudad",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4042",
+    "title": "Avda. Tte. Donato Álvarez 1996/98 PB UF. 1, Villa Gral. Mitre, C.A.B.A",
+    "description": "",
+    "category": "real_estate",
+    "base_price": 36656.54,
+    "currency": "USD",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-08T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": "Buenos Aires"
+    },
+    "images": [
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145559/1"
+    ],
+    "scraped_at": "2026-12-19T08:53:22.513600+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
   },
   {
     "id": "banco_ciudad:4033",
@@ -1142,7 +867,7 @@
     "images": [
       "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145478/1"
     ],
-    "scraped_at": "2026-12-18T09:05:43.080904+00:00",
+    "scraped_at": "2026-12-19T08:53:29.356618+00:00",
     "extra": {
       "market_data": {
         "source": "market_reference",
@@ -1164,7 +889,7 @@
         "description": "",
         "base_price": 450000.0,
         "currency": "ARS",
-        "base_price_usd": 265.49,
+        "base_price_usd": 266.27,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -1183,7 +908,7 @@
         "description": "",
         "base_price": 460000.0,
         "currency": "ARS",
-        "base_price_usd": 271.39,
+        "base_price_usd": 272.19,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -1202,7 +927,7 @@
         "description": "",
         "base_price": 690000.0,
         "currency": "ARS",
-        "base_price_usd": 407.08,
+        "base_price_usd": 408.28,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -1221,7 +946,7 @@
         "description": "",
         "base_price": 710000.0,
         "currency": "ARS",
-        "base_price_usd": 418.88,
+        "base_price_usd": 420.12,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -1240,7 +965,7 @@
         "description": "",
         "base_price": 520000.0,
         "currency": "ARS",
-        "base_price_usd": 306.78,
+        "base_price_usd": 307.69,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -1259,7 +984,7 @@
         "description": "",
         "base_price": 540000.0,
         "currency": "ARS",
-        "base_price_usd": 318.58,
+        "base_price_usd": 319.53,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -1278,7 +1003,7 @@
         "description": "",
         "base_price": 390000.0,
         "currency": "ARS",
-        "base_price_usd": 230.09,
+        "base_price_usd": 230.77,
         "deposit_required": 0.0,
         "starts_at": null,
         "ends_at": null,
@@ -1294,51 +1019,47 @@
     "lot_count": 7
   },
   {
-    "id": "banco_ciudad:4040",
+    "id": "banco_ciudad:4037",
     "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4040",
-    "title": "Peru 1086/88 Piso 1° \"A\" UF 4, San Telmo, C.A.B.A",
+    "source_url": "https://subastas.bancociudad.com.ar/subasta/4037",
+    "title": "MOTOCOMPRESORES",
     "description": "",
     "category": "real_estate",
-    "base_price": 73700.0,
-    "currency": "USD",
+    "base_price": 7500000.0,
+    "currency": "ARS",
     "status": "published",
     "starts_at": null,
-    "ends_at": "2027-01-08T00:00:00",
+    "ends_at": "2026-12-30T00:00:00",
     "location": {
       "province": "CABA",
       "city": "Buenos Aires"
     },
     "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145557/1"
+      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145516/1"
     ],
-    "scraped_at": "2026-12-18T09:05:50.896862+00:00",
+    "scraped_at": "2026-12-19T08:53:38.660505+00:00",
     "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
-    "id": "banco_ciudad:4019",
-    "source": "banco_ciudad",
-    "source_url": "https://subastas.bancociudad.com.ar/subasta/4019",
-    "title": "CANGAYE 1016 - VERSALLES - C.A.B.A.",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 108608.26,
-    "currency": "USD",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": "2026-12-22T00:00:00",
-    "location": {
-      "province": "CABA",
-      "city": "Buenos Aires"
-    },
-    "images": [
-      "https://subastas.bancociudad.com.ar/subastas_rest/lotes/imagen/145302/1"
+    "lots": [
+      {
+        "lot_id": "bc:4037:500",
+        "lot_number": 500,
+        "title": "000,00 UN MOTOCOMPRESOR,MARCA CETEC, MODELO DTR175, SERIE NRO 5814, PRESIÓN ... Dep. en garantía:",
+        "description": "",
+        "base_price": 1500000.0,
+        "currency": "ARS",
+        "base_price_usd": 887.57,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://subastas.bancociudad.com.ar/subastas_rest/subastas/imagen/4037/500"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
     ],
-    "scraped_at": "2026-12-18T09:05:58.627034+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
+    "lot_count": 1
   }
 ]

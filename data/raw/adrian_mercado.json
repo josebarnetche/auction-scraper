@@ -19,7 +19,7 @@
       "https://amercado.azureedge.net/cms/resources/images/subastas/4734/b33eef83ebe90d7e4aeebd82b04ae570-desktop.jpg",
       "https://amercado.azureedge.net/cms/resources/images/subastas/4734/b33eef83ebe90d7e4aeebd82b04ae570-mobile.jpg"
     ],
-    "scraped_at": "2026-12-22T09:45:19.211911+00:00",
+    "scraped_at": "2026-12-23T09:27:07.178529+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4734_condition_report_34225080.pdf",
@@ -239,6 +239,238 @@
     "lot_count": 9
   },
   {
+    "id": "adrian_mercado:4742",
+    "source": "adrian_mercado",
+    "source_url": "https://www.adrianmercado.com.ar/subastas/subasta-de-racks-metalicos-galvanizados-4742",
+    "title": "SUBASTA EN VIVOSubasta de racks metálicos galvanizadosEstanterías metálicas galvanizadas: 91 bastidores de 4,50 m y 6,00 m de alto con 462 largueros de 2,30 m. Buenos Aires.Miércoles\n                    13/1/2027A confirmarID 2495",
+    "description": "Ubicación Términos y condiciones Descargar Ubicación Ubicación: Cam. de Cintura 8753, B1839 9 de Abril, Buenos Aires Condiciones generales Descargar",
+    "category": "machinery",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-13T00:00:00",
+    "location": {
+      "province": "Buenos Aires",
+      "city": ""
+    },
+    "images": [
+      "https://amercado.azureedge.net/cms/resources/images/subastas/4742/eb2629400f85ce9c97183d0c709ca9b8-desktop.jpg",
+      "https://amercado.azureedge.net/cms/resources/images/subastas/4742/eb2629400f85ce9c97183d0c709ca9b8-mobile.jpg"
+    ],
+    "scraped_at": "2026-12-23T09:27:15.227149+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/adrian_mercado/adrian_mercado:4742_condition_report_34225080.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4742_condition_report_67d8caff.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4742_condition_report_bbd2b7a8.pdf"
+      ]
+    },
+    "lots": [
+      {
+        "lot_id": "am:4742:1",
+        "lot_number": 1,
+        "title": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "description": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "base_price": 150000000.0,
+        "currency": "ARS",
+        "base_price_usd": 87976.54,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199029/64a6db7770a36c21c7f45057cd26349c-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199029/7976d2d7d63dcb0b129fca10c0832e79-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199029/400273e8e28c28dd033aa72ff01c0b88-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199029/ef3d79b7014f4eeac1271f00d8d62eac-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199029/cf076abc00e3443b0fb10b29efedb5c9-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4742:2",
+        "lot_number": 2,
+        "title": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "description": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "base_price": 150000000.0,
+        "currency": "ARS",
+        "base_price_usd": 87976.54,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199030/1035028c179d48af1f598f481b72d7fd-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199030/53ead7dfd721cb0f876e1acc5debcf14-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199030/f7d5bef2deb095db0ac442a3ecf3ae2b-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199030/4ddebcca96118e6eb712380a7a74233a-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199030/99667a5ad1e57a656d9aad9f682f6fdc-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4742:3",
+        "lot_number": 3,
+        "title": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "description": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "base_price": 150000000.0,
+        "currency": "ARS",
+        "base_price_usd": 87976.54,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199031/a810b7c94edf98301a2c607640640ab2-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199031/4b16e4c29d17c9f83ea95f3f16367676-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199031/2c8c7c19d243bc27cab1c845b33b7aee-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199031/2f86f45a52125c0e82f229f906827135-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199031/d270ddf2296354ac2b4981ed3ac3ee83-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4742:4",
+        "lot_number": 4,
+        "title": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "description": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "base_price": 150000000.0,
+        "currency": "ARS",
+        "base_price_usd": 87976.54,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199032/d5bdaea102985dd66b2620fc2efd7fae-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199032/1af8b193dd9739eba0bc57000980d912-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199032/0a8db569090151b3bf44807f63e21c61-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199032/a8ff0a89b7616f587b66ff920c00708c-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199032/0a2d749db1cb8c7720ecde81665547c9-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4742:5",
+        "lot_number": 5,
+        "title": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "description": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "base_price": 150000000.0,
+        "currency": "ARS",
+        "base_price_usd": 87976.54,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199033/d2946053413bf0baae2bd2e45318fd0d-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199033/d42f15ccf20ef68adc06afe3b4241d44-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199033/3b08858b06d3c3cb21af2db2ac7da4ee-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199033/6c07de1c13c50e44174c8c1bfa01a779-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199033/14791aabb3e47b5c9a32b38f348e5c5f-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4742:6",
+        "lot_number": 6,
+        "title": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "description": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "base_price": 150000000.0,
+        "currency": "ARS",
+        "base_price_usd": 87976.54,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199034/0183f099012f08f2c343191e6b9a22e1-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199034/8e5186a2af369367b40512dcd3e86a86-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199034/5ff22508b5e0dc73c4b4226ff3275e68-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199034/68ecea03c7d3d867503f477039672c0f-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199034/c7b584a0edfb67cde20d16987ca718e0-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4742:7",
+        "lot_number": 7,
+        "title": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "description": "7 bastidores x 4,50 mtrs galvanizados x 1 mtrs de profundidad 36 largueros 2,30 mtrs para 3.200 kg.",
+        "base_price": 150000000.0,
+        "currency": "ARS",
+        "base_price_usd": 87976.54,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199035/7738c1011cf27e3cac27a8c281eb340f-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199035/da00e71db53f2b74fe4d4dd93586d0e8-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199035/6decd42fd24ea8ee65c8a19e2a343844-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199035/62de8fb089d52e0501d31714d81ee016-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199035/c4910b4d7f2c148772f7ce7a029c4b9b-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
+    ],
+    "lot_count": 7
+  },
+  {
+    "id": "adrian_mercado:4696",
+    "source": "adrian_mercado",
+    "source_url": "https://www.adrianmercado.com.ar/subastas/subasta-de-retroexcavadora-jcb-3cx-con-estabilizadores-traseros-ano-2007-v-hermanos-y-cia-s-r-l-4696",
+    "title": "SUBASTA EN VIVOSubasta de retroexcavadora JCB 3CX con estabilizadores traseros año 2007 - V HERMANOS Y CIA S.R.L.Retroexcavadora JCB 3CX año 2007 con estabilizadores traseros y pala de 0,77 m3, horas de uso desconocidas. Salta.Jueves\n                    14/1/2027A confirmarID 2449",
+    "description": "Ubicación Términos y condiciones Descargar Ubicación Ubicación: Aramburu 3062, A4408 Salta Condiciones generales Descargar",
+    "category": "vehicles",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-14T00:00:00",
+    "location": {
+      "province": "Córdoba",
+      "city": ""
+    },
+    "images": [
+      "https://amercado.azureedge.net/cms/resources/images/subastas/4696/2b12c3cc734026a6c31fbbec9ede1334-desktop.jpg",
+      "https://amercado.azureedge.net/cms/resources/images/subastas/4696/2b12c3cc734026a6c31fbbec9ede1334-mobile.jpg"
+    ],
+    "scraped_at": "2026-12-23T09:27:23.295705+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/adrian_mercado/adrian_mercado:4696_condition_report_34225080.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4696_condition_report_67d8caff.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4696_condition_report_bbd2b7a8.pdf"
+      ],
+      "market_data": {
+        "source": "market_reference",
+        "keyword_match": "excavadora",
+        "min_usd": 15000,
+        "max_usd": 200000,
+        "typical_usd": 45000,
+        "category": "machinery"
+      }
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
     "id": "adrian_mercado:4729",
     "source": "adrian_mercado",
     "source_url": "https://www.adrianmercado.com.ar/subastas/subasta-de-containera-belotti-autoelevadores-clark-hangcha-y-tcm-escaner-de-pallets-nuctech-y-basculas-para-camiones-gemez-s-a-4729",
@@ -258,12 +490,263 @@
       "https://amercado.azureedge.net/cms/resources/images/subastas/4729/41823b795149be33c6ef2b93dc889a41-desktop.jpg",
       "https://amercado.azureedge.net/cms/resources/images/subastas/4729/41823b795149be33c6ef2b93dc889a41-mobile.jpg"
     ],
-    "scraped_at": "2026-12-22T09:45:27.269678+00:00",
+    "scraped_at": "2026-12-23T09:27:31.366927+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4729_condition_report_34225080.pdf",
         "data/documents/adrian_mercado/adrian_mercado:4729_condition_report_67d8caff.pdf",
         "data/documents/adrian_mercado/adrian_mercado:4729_condition_report_bbd2b7a8.pdf"
+      ],
+      "market_data": {
+        "source": "market_reference",
+        "keyword_match": "autoelevador",
+        "min_usd": 6000,
+        "max_usd": 60000,
+        "typical_usd": 15000,
+        "category": "machinery"
+      }
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "adrian_mercado:4741",
+    "source": "adrian_mercado",
+    "source_url": "https://www.adrianmercado.com.ar/subastas/subasta-de-camiones-mixer-astra-y-ford-f-14-000-mixer-indumix-pala-cargadora-case-y-fabricadora-de-ladrillos-la-casa-de-la-construccion-s-r-l-4741",
+    "title": "SUBASTA EN VIVOSubasta de camiones mixer Astra y Ford F-14.000, mixer Indumix, pala cargadora Case y fabricadora de ladrillos - LA CASA DE LA CONSTRUCCIÓN S.R.L.Camión mixer Astra HD7, semirremolque hormigonero Indumix, Ford F-14.000, pala cargadora Case W20E y fabricadora de ladrillos. Santa Fe.Jueves\n                    14/1/2027A confirmarID 2494",
+    "description": "Ubicación 1 Ubicación 2 Términos y condiciones Descargar Ubicación Ubicación: 76GJ+28, San Lorenzo, Santa Fe Ubicación 2 Ubicación: Blvd. Urquiza 2780, S2200 San Lorenzo, Santa Fe Condiciones generales Descargar",
+    "category": "real_estate",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-14T00:00:00",
+    "location": {
+      "province": "Córdoba",
+      "city": ""
+    },
+    "images": [
+      "https://amercado.azureedge.net/cms/resources/images/subastas/4741/9555d0c928e007b01d2a84d807d6d3d4-desktop.jpg",
+      "https://amercado.azureedge.net/cms/resources/images/subastas/4741/9555d0c928e007b01d2a84d807d6d3d4-mobile.jpg"
+    ],
+    "scraped_at": "2026-12-23T09:27:39.422730+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/adrian_mercado/adrian_mercado:4741_condition_report_34225080.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4741_condition_report_67d8caff.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4741_condition_report_bbd2b7a8.pdf"
+      ],
+      "market_data": {
+        "source": "market_reference",
+        "keyword_match": "pala cargadora",
+        "min_usd": 40000,
+        "max_usd": 200000,
+        "typical_usd": 75000,
+        "category": "machinery"
+      },
+      "premium_info": {
+        "is_premium": true,
+        "premium_type": "factory",
+        "premium_types": [
+          "factory"
+        ],
+        "confidence": 0.3,
+        "why_premium": "Detected: factory"
+      },
+      "is_opportunity": true,
+      "opportunity_reason": "factory"
+    },
+    "lots": [
+      {
+        "lot_id": "am:4741:2",
+        "lot_number": 2,
+        "title": "Dom: CXK912, Int: 65 Chasis con cabina Astra, mod. HD7 84.38, año 1999, tracción 8x4, km. 166. 210 (",
+        "description": "Dom: CXK912, Int: 65 Chasis con cabina Astra, mod. HD7 84.38, año 1999, tracción 8x4, km. 166. 210 (",
+        "base_price": 3800000000.0,
+        "currency": "ARS",
+        "base_price_usd": 2228739.0,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199013/a084b84fa15e82659f3579b36d31b020-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199013/e18380c2f401a58fd9ca1ab98c90c2eb-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199013/e02977445797f2f79bc8d487fabd11c0-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199013/1bd55e530a9b8f3e11f9ee8f887af1ef-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199013/4c87b7c129e831a2fa45e8f2748d01d8-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4741:3",
+        "lot_number": 3,
+        "title": "Dom: POK854, Int: 60 Semirremolque de 2 ejes fijos con equipo moto hormigonero Indumix, año 2016, mo",
+        "description": "Dom: POK854, Int: 60 Semirremolque de 2 ejes fijos con equipo moto hormigonero Indumix, año 2016, mo",
+        "base_price": 2800000000.0,
+        "currency": "ARS",
+        "base_price_usd": 1642228.74,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199014/f87791e8223af5c161279d1b955f022b-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199014/58967d44e8cbad779f05fa43c7b98282-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199014/b8f297e849313c7244ae396ecdc8629a-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199014/84dc078c82485796bb71314b51b32fb4-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199014/93c3209e62474b4e3d040ac657f3209d-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4741:5",
+        "lot_number": 5,
+        "title": "Int: 1 Dom: DGK057 Chasis con cabina Ford, mod. F-14.000 HD Largo, año 2000, tracción 4x2, km. 169.9",
+        "description": "Int: 1 Dom: DGK057 Chasis con cabina Ford, mod. F-14.000 HD Largo, año 2000, tracción 4x2, km. 169.9",
+        "base_price": 1600000000.0,
+        "currency": "ARS",
+        "base_price_usd": 938416.42,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199015/2b3def0b7db8d82ad7b3a4db3e33b8c6-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199015/04e83028f15c52f0b7c28f87467256b7-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199015/20200c7948f6d112f70818ea6d471210-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199015/7db34be549d226a7f638a3e353d7c997-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199015/05ecb611dc0d87eedc5eb1c257254b62-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4741:6",
+        "lot_number": 6,
+        "title": "Dom: DKR219 Int: 3 Chasis con cabina Ford, mod. F-14.000 HD Largo, año 2000, tracción 4x2, km. 365.9",
+        "description": "Dom: DKR219 Int: 3 Chasis con cabina Ford, mod. F-14.000 HD Largo, año 2000, tracción 4x2, km. 365.9",
+        "base_price": 1000000000.0,
+        "currency": "ARS",
+        "base_price_usd": 586510.26,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199016/4ffc7e8cbac984f72847270161a4f2c3-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199016/121a2d597135cd8a07eb1001d029d070-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199016/b266fdcfde2d85f58d7265c4feef687b-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199016/32121e4451d26d5fbc18e5c67a15a40c-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199016/3a6f664b48fc351a12e42b6148903f92-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4741:7",
+        "lot_number": 7,
+        "title": "Int: 31 Acoplado tanque regador de 2 ejes (1 de ellos direccional con lanza), cap. 3000 lts., con ca",
+        "description": "Int: 31 Acoplado tanque regador de 2 ejes (1 de ellos direccional con lanza), cap. 3000 lts., con ca",
+        "base_price": 70000000.0,
+        "currency": "ARS",
+        "base_price_usd": 41055.72,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199017/7340b25566cf12a1c454f7fd4d10af54-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199017/62a0fcc003f794ff5272ac241f1547ed-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199017/3f14a8c616149cf2fd1bf5a528967118-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199017/b2ce2e91da96ecf7dd4bc28770ef9ec3-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199017/deb9cef7b3ab8a117af59aeaa2a1c9ba-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4741:10",
+        "lot_number": 10,
+        "title": "Pala cargadora frontal hidráulica articulada Case, mod. W20E, año 2004, horas de trabajo 23.813 hs.",
+        "description": "Pala cargadora frontal hidráulica articulada Case, mod. W20E, año 2004, horas de trabajo 23.813 hs.",
+        "base_price": 2500000000.0,
+        "currency": "ARS",
+        "base_price_usd": 1466275.66,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199018/56a80f87953a8bfe184f9a568dd01ddc-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199018/ab96eaa390d9bc2910f9eac7fa7dc075-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199018/85262344fdd65966b8039de640330a18-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199018/35af1f7130e12ecea3b0f904b280a490-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199018/08773fba0f05671cf389b07a6e6a8018-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      },
+      {
+        "lot_id": "am:4741:13",
+        "lot_number": 13,
+        "title": "Fabricadora de ladrillos MyM Metalúrgica (san francisco córdoba), mod. C45, cap. De producción 1000/",
+        "description": "Fabricadora de ladrillos MyM Metalúrgica (san francisco córdoba), mod. C45, cap. De producción 1000/",
+        "base_price": 1200000000.0,
+        "currency": "ARS",
+        "base_price_usd": 703812.32,
+        "deposit_required": 0.0,
+        "starts_at": null,
+        "ends_at": null,
+        "images": [
+          "https://amercado.azureedge.net/cms/resources/galleries/199019/bbb078a0d8dd7601a8cf84397cb0d5c9-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199019/e92f01b7d98d00acb82d74f60ce83ff9-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199019/2a9fa742fed7533c0abf10cc04929d82-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199019/fd29abca48cd9be2c9189f5521b10b1e-255x190.jpg",
+          "https://amercado.azureedge.net/cms/resources/galleries/199019/114ca30fca21434dcf308af6dce7a902-255x190.jpg"
+        ],
+        "ai_specs": null,
+        "ai_market_value_usd": null,
+        "ai_opportunity_score": null,
+        "ai_analyzed_at": null
+      }
+    ],
+    "lot_count": 7
+  },
+  {
+    "id": "adrian_mercado:4740",
+    "source": "adrian_mercado",
+    "source_url": "https://www.adrianmercado.com.ar/subastas/subasta-de-autoelevadores-toyota-y-linde-zorra-hidraulica-unirrol-equipos-de-laboratorio-memmert-y-repuestos-loginter-s-a-4740",
+    "title": "SUBASTA EN VIVOSubasta de autoelevadores Toyota y Linde, zorra hidráulica Unirrol, equipos de laboratorio Memmert y repuestos - LOGINTER S.A.Autoelevadores eléctricos Toyota 7FB25 y a gas Linde H18T, zorra Unirrol, prensa Carver, zaranda Tyler, estufas Memmert y respuestos. CABA.Jueves\n                    28/1/2027A confirmarID 2493",
+    "description": "Ubicación Términos y condiciones Descargar Ubicación Ubicación: Av. Pres. Ramón S. Castillo 750, C1104 CABA Condiciones generales Descargar",
+    "category": "real_estate",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-28T00:00:00",
+    "location": {
+      "province": "CABA",
+      "city": ""
+    },
+    "images": [
+      "https://amercado.azureedge.net/cms/resources/images/subastas/4740/281a2d0e8b8f40afc2bfd00e7252ff39-desktop.jpg",
+      "https://amercado.azureedge.net/cms/resources/images/subastas/4740/281a2d0e8b8f40afc2bfd00e7252ff39-mobile.jpg"
+    ],
+    "scraped_at": "2026-12-23T09:27:47.468905+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/adrian_mercado/adrian_mercado:4740_condition_report_34225080.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4740_condition_report_67d8caff.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4740_condition_report_bbd2b7a8.pdf"
       ],
       "market_data": {
         "source": "market_reference",
@@ -294,7 +777,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-22T09:45:35.326606+00:00",
+    "scraped_at": "2026-12-23T09:27:55.529404+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4698_condition_report_34225080.pdf",
@@ -322,7 +805,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-22T09:45:43.379414+00:00",
+    "scraped_at": "2026-12-23T09:28:03.573022+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4735_condition_report_34225080.pdf",
@@ -428,7 +911,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-22T09:45:51.437687+00:00",
+    "scraped_at": "2026-12-23T09:28:11.615990+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4736_condition_report_34225080.pdf",
@@ -649,7 +1132,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-22T09:45:59.488685+00:00",
+    "scraped_at": "2026-12-23T09:28:19.658237+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4737_condition_report_34225080.pdf",
@@ -757,7 +1240,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-22T09:46:07.531926+00:00",
+    "scraped_at": "2026-12-23T09:28:27.704675+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4738_condition_report_34225080.pdf",
@@ -877,7 +1360,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-22T09:46:15.579608+00:00",
+    "scraped_at": "2026-12-23T09:28:35.749397+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4739_condition_report_34225080.pdf",
@@ -1144,7 +1627,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-22T09:46:23.631479+00:00",
+    "scraped_at": "2026-12-23T09:28:43.804135+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4484_condition_report_34225080.pdf",
@@ -1180,7 +1663,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-22T09:46:31.687431+00:00",
+    "scraped_at": "2026-12-23T09:28:51.863802+00:00",
     "extra": {
       "documents": [
         "data/documents/adrian_mercado/adrian_mercado:4508_condition_report_34225080.pdf",
@@ -1200,11 +1683,47 @@
     "lot_count": 0
   },
   {
-    "id": "adrian_mercado:20012381",
+    "id": "adrian_mercado:4732",
+    "source": "adrian_mercado",
+    "source_url": "https://www.adrianmercado.com.ar/subastas/subasta-de-excavadora-sobre-orugas-caterpillar-320-cl-ano-2005-4732",
+    "title": "Subasta de excavadora sobre orugas Caterpillar 320 CL año 2005",
+    "description": "Ubicación Términos y condiciones Descargar Ubicación Ubicación: Río Gallegos, Santa Cruz Condiciones generales Descargar",
+    "category": "machinery",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-21T00:00:00",
+    "location": {
+      "province": "Córdoba",
+      "city": ""
+    },
+    "images": [],
+    "scraped_at": "2026-12-23T09:28:59.909569+00:00",
+    "extra": {
+      "documents": [
+        "data/documents/adrian_mercado/adrian_mercado:4732_condition_report_34225080.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4732_condition_report_67d8caff.pdf",
+        "data/documents/adrian_mercado/adrian_mercado:4732_condition_report_bbd2b7a8.pdf"
+      ],
+      "market_data": {
+        "source": "market_reference",
+        "keyword_match": "excavadora",
+        "min_usd": 15000,
+        "max_usd": 200000,
+        "typical_usd": 45000,
+        "category": "machinery"
+      }
+    },
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "adrian_mercado:46700095",
     "source": "adrian_mercado",
     "source_url": "https://www.adrianmercado.com.ar/tel:+541139847400",
-    "title": "GRUMAQ S.R.L.",
-    "description": "Subasta de grúa P&H sobre camión, semirremolque extensible Lufkin, tractor Massey Ferguson, pantógrafo CNC y soldadoras",
+    "title": "GEMEZ S.A.",
+    "description": "Subasta de containera Belotti, autoelevadores Clark, Hangcha y TCM, escáner de pallets Nuctech y básculas para camiones",
     "category": "vehicles",
     "base_price": 5411.0,
     "currency": "ARS",
@@ -1218,14 +1737,14 @@
     "images": [
       "https://www.adrianmercado.com.ar/images/logo_grupo_2022_02.svg"
     ],
-    "scraped_at": "2026-12-22T09:45:05.350017+00:00",
+    "scraped_at": "2026-12-23T09:26:54.534166+00:00",
     "extra": {
       "market_data": {
         "source": "market_reference",
-        "keyword_match": "tractor",
-        "min_usd": 8000,
-        "max_usd": 150000,
-        "typical_usd": 35000,
+        "keyword_match": "autoelevador",
+        "min_usd": 6000,
+        "max_usd": 60000,
+        "typical_usd": 15000,
         "category": "machinery"
       },
       "discount_percent": 100.0,

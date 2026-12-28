@@ -1,27 +1,5 @@
 [
   {
-    "id": "global_remates:auction_3270",
-    "source": "global_remates",
-    "source_url": "https://www.globalremates.com.ar/AuctionDetails.aspx?id=3270",
-    "title": "Global Rural",
-    "description": "",
-    "category": "real_estate",
-    "base_price": 0.0,
-    "currency": "ARS",
-    "status": "published",
-    "starts_at": null,
-    "ends_at": null,
-    "location": {
-      "province": "",
-      "city": ""
-    },
-    "images": [],
-    "scraped_at": "2026-12-27T09:43:32.395598+00:00",
-    "extra": {},
-    "lots": [],
-    "lot_count": 0
-  },
-  {
     "id": "global_remates:auction_3300",
     "source": "global_remates",
     "source_url": "https://www.globalremates.com.ar/AuctionDetails.aspx?id=3300",
@@ -38,7 +16,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-27T09:43:32.395785+00:00",
+    "scraped_at": "2026-12-28T10:43:21.812790+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -60,7 +38,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-27T09:43:32.395997+00:00",
+    "scraped_at": "2026-12-28T10:43:21.812887+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -82,7 +60,7 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-27T09:43:32.396192+00:00",
+    "scraped_at": "2026-12-28T10:43:21.812981+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -104,7 +82,29 @@
       "city": ""
     },
     "images": [],
-    "scraped_at": "2026-12-27T09:43:32.396363+00:00",
+    "scraped_at": "2026-12-28T10:43:21.813061+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "global_remates:auction_3301",
+    "source": "global_remates",
+    "source_url": "https://www.globalremates.com.ar/AuctionDetails.aspx?id=3301",
+    "title": "Inoxidables Patagonia",
+    "description": "",
+    "category": "other",
+    "base_price": 0.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": null,
+    "location": {
+      "province": "",
+      "city": ""
+    },
+    "images": [],
+    "scraped_at": "2026-12-28T10:43:21.813213+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -128,7 +128,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3300/42663/3289_Lote_33.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.399063+00:00",
+    "scraped_at": "2026-12-28T10:43:21.814533+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -152,7 +152,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3300/42665/3289_Lote_35.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.399577+00:00",
+    "scraped_at": "2026-12-28T10:43:21.814740+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -176,7 +176,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3300/42667/3289_Lote_37.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.400161+00:00",
+    "scraped_at": "2026-12-28T10:43:21.814938+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -200,7 +200,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3306/42708/3306_Lote_02.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.400678+00:00",
+    "scraped_at": "2026-12-28T10:43:21.815167+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -224,7 +224,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3306/42711/3306_Lote_06.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.401197+00:00",
+    "scraped_at": "2026-12-28T10:43:21.815384+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -248,7 +248,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3306/42718/3306_Lote_17.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.401680+00:00",
+    "scraped_at": "2026-12-28T10:43:21.815607+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -272,7 +272,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3306/42722/3306_Lote_25.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.402125+00:00",
+    "scraped_at": "2026-12-28T10:43:21.815783+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -296,7 +296,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42694/3305_Lote_06.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.402574+00:00",
+    "scraped_at": "2026-12-28T10:43:21.815982+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -320,7 +320,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42695/3305_Lote_07.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.403031+00:00",
+    "scraped_at": "2026-12-28T10:43:21.816163+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -344,7 +344,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42696/3305_Lote_08.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.403452+00:00",
+    "scraped_at": "2026-12-28T10:43:21.816355+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -353,7 +353,7 @@
     "id": "global_remates:lot_42698",
     "source": "global_remates",
     "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42698",
-    "title": "Aluar Aluminio Argentino S.A.I.C. RENAULT KANGOO RL DIESEL A/A 1.9 D 5...",
+    "title": "Aluar Aluminio Argentino S.A.I.C. RENAULT KANGOO RL DIESEL A/A 1.9 D 5... JUENLU2010",
     "description": "",
     "category": "vehicles",
     "base_price": 2900000.0,
@@ -368,7 +368,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42698/3305_Lote_10.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.403886+00:00",
+    "scraped_at": "2026-12-28T10:43:21.816539+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -392,7 +392,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42704/3305_Lote_16.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.404307+00:00",
+    "scraped_at": "2026-12-28T10:43:21.816715+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -416,7 +416,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3305/42705/3305_Lote_17.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.404742+00:00",
+    "scraped_at": "2026-12-28T10:43:21.816893+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -440,7 +440,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3298/42656/3298_Lote_37.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.405184+00:00",
+    "scraped_at": "2026-12-28T10:43:21.817067+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -464,7 +464,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3298/42657/3298_Lote_38.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.405594+00:00",
+    "scraped_at": "2026-12-28T10:43:21.817233+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -488,7 +488,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3298/42658/3298_Lote_39.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.406045+00:00",
+    "scraped_at": "2026-12-28T10:43:21.817416+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -512,7 +512,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3301/42669/3301_Lote_02.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.406572+00:00",
+    "scraped_at": "2026-12-28T10:43:21.817580+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -536,7 +536,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3301/42671/3301_Lote_04.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.407026+00:00",
+    "scraped_at": "2026-12-28T10:43:21.817739+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -560,7 +560,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3301/42672/3301_Lote_05.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.407448+00:00",
+    "scraped_at": "2026-12-28T10:43:21.817902+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -584,7 +584,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3302/42674/3302_Lote_07.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.407883+00:00",
+    "scraped_at": "2026-12-28T10:43:21.818070+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -608,7 +608,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3302/42676/3302_Lote_09.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.408206+00:00",
+    "scraped_at": "2026-12-28T10:43:21.818233+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -632,7 +632,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3302/42678/3302_Lote_11.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.408571+00:00",
+    "scraped_at": "2026-12-28T10:43:21.818416+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -656,7 +656,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3303/42680/3303_Lote_13.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.409008+00:00",
+    "scraped_at": "2026-12-28T10:43:21.818639+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -680,7 +680,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3303/42682/3303_Lote_15.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.409440+00:00",
+    "scraped_at": "2026-12-28T10:43:21.818908+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -704,7 +704,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3303/42684/3303_Lote_17.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.409920+00:00",
+    "scraped_at": "2026-12-28T10:43:21.819152+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -728,7 +728,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3304/42685/3304_Lote_18.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.410367+00:00",
+    "scraped_at": "2026-12-28T10:43:21.819409+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -752,7 +752,7 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3304/42687/3304_Lote_20.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.410768+00:00",
+    "scraped_at": "2026-12-28T10:43:21.819639+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
@@ -776,7 +776,79 @@
     "images": [
       "https://www.globalremates.com.ar/Register/Auctions/3304/42688/3304_Lote_21.jpg"
     ],
-    "scraped_at": "2026-12-27T09:43:32.411199+00:00",
+    "scraped_at": "2026-12-28T10:43:21.819867+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "global_remates:lot_42729",
+    "source": "global_remates",
+    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42729",
+    "title": "Leandro E. Belich CHIMANGO HIDRAULICO SEMILLERO \"PIERI...",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 500000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-29T12:05:00",
+    "location": {
+      "province": "",
+      "city": ""
+    },
+    "images": [
+      "https://www.globalremates.com.ar/Register/Auctions/3307/42729/3307_Lote_10.jpg"
+    ],
+    "scraped_at": "2026-12-28T10:43:21.820116+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "global_remates:lot_42733",
+    "source": "global_remates",
+    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42733",
+    "title": "Leandro E. Belich GRUPO ELECTRÓGENO DIESEL 16 KVA, TRI...",
+    "description": "",
+    "category": "machinery",
+    "base_price": 500000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-29T12:09:00",
+    "location": {
+      "province": "",
+      "city": ""
+    },
+    "images": [
+      "https://www.globalremates.com.ar/Register/Auctions/3307/42733/3307_Lote_14.jpg"
+    ],
+    "scraped_at": "2026-12-28T10:43:21.820421+00:00",
+    "extra": {},
+    "lots": [],
+    "lot_count": 0
+  },
+  {
+    "id": "global_remates:lot_42736",
+    "source": "global_remates",
+    "source_url": "https://www.globalremates.com.ar/LotDetails.aspx?id=42736",
+    "title": "Leandro E. Belich ACOPLADO BATAN 1.500 LTS. PARA COMBU...",
+    "description": "",
+    "category": "vehicles",
+    "base_price": 500000.0,
+    "currency": "ARS",
+    "status": "published",
+    "starts_at": null,
+    "ends_at": "2027-01-29T12:12:00",
+    "location": {
+      "province": "",
+      "city": ""
+    },
+    "images": [
+      "https://www.globalremates.com.ar/Register/Auctions/3307/42736/3307_Lote_17.jpg"
+    ],
+    "scraped_at": "2026-12-28T10:43:21.820641+00:00",
     "extra": {},
     "lots": [],
     "lot_count": 0
